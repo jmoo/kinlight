@@ -14,4 +14,4 @@ edit-url-template = "https://github.com/jmoo/kinlight/edit/master/docs/{path}"
 git-repository-url = "https://github.com/jmoo/kinlight"
 no-section-label = true
 preferred-dark-theme = "navy"
-site-url = "/kinlight/docs/"
+site-url = "/docs/"

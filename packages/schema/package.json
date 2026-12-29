@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "The Kinlight source and bundle formats as Zod schemas, and the rules that turn one into the other.",
-  "homepage": "https://jmoo.github.io/kinlight/",
+  "homepage": "https://kinlight.johndm.dev/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jmoo/kinlight.git",

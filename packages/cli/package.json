@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Check, compile and serve a Kinlight family: a family tree drawn as a night sky.",
-  "homepage": "https://jmoo.github.io/kinlight/",
+  "homepage": "https://kinlight.johndm.dev/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jmoo/kinlight.git",

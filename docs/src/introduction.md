@@ -41,7 +41,7 @@ nix run github:jmoo/kinlight
 ```
 
 The same example is on the web at
-[jmoo.github.io/kinlight](https://jmoo.github.io/kinlight/). To start your own
+[kinlight.johndm.dev](https://kinlight.johndm.dev/). To start your own
 family, follow the [Quick start](guide/quick-start.md).
 
 ## What a family looks like

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "The Kinlight viewer: a family drawn as a night sky.",
-  "homepage": "https://jmoo.github.io/kinlight/",
+  "homepage": "https://kinlight.johndm.dev/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jmoo/kinlight.git",
