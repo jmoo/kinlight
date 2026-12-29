@@ -1,0 +1,49 @@
+kinlight: 2
+title: The Roosevelts
+subtitle: Oyster Bay and Hyde Park, from New Amsterdam to the twentieth century
+description: |
+  Near the root of this sky is one couple in seventeenth-century New York, Nicholas
+  Roosevelt and Heyltje Jans Kunst; his father had come from the Dutch Republic to
+  New Amsterdam. Their sons Johannes and Jacobus began two
+  branches that stayed in touch for two hundred years: the Oyster Bay Roosevelts, who
+  produced Theodore, and the Hyde Park Roosevelts, who produced Franklin. Eleanor
+  belongs to both: Theodore's niece by birth, Franklin's wife by marriage, and his
+  fifth cousin once removed. The Bullochs of Georgia, the Delanos of the Hudson and
+  the Halls of Tivoli come in through the mothers.
+
+  Every person shown has died; living descendants are deliberately left out. This is
+  an example family that ships with Kinlight, compiled from public sources: national
+  parks, presidential libraries, documentary editions, reference works and old
+  newspapers. Each person's sources are listed with their story, and a brighter star
+  means more of that life has survived in the record.
+anchor: eleanor-roosevelt
+home: hyde-park
+living: { show: name-only }
+start:
+  - eleanor-roosevelt
+  - theodore-roosevelt
+  - franklin-d-roosevelt
+  - martha-bulloch-roosevelt
+  - elliott-roosevelt
+  - alice-roosevelt-longworth
+  - quentin-roosevelt
+  - james-dunwoody-bulloch
+  - sara-delano-roosevelt
+  - nicholas-roosevelt
+regions:
+  - New York City
+  - Long Island
+  - Hudson Valley
+  - Upstate New York
+  - New England
+  - Washington
+  - Georgia
+  - Across America
+  - Abroad
+links:
+  - label: Franklin D. Roosevelt Presidential Library and Museum
+    url: https://www.fdrlibrary.org/
+  - label: Theodore Roosevelt Center at Dickinson State University
+    url: https://www.theodorerooseveltcenter.org/
+  - label: The Eleanor Roosevelt Papers Project
+    url: https://erpapers.columbian.gwu.edu/

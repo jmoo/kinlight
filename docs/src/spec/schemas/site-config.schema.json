@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:site-config:1",
+  "title": "site-config",
+  "type": "object",
+  "properties": {
+    "bundle": {
+      "type": "string"
+    },
+    "demo": {
+      "type": "boolean"
+    },
+    "docs": {
+      "type": "string",
+      "pattern": "^https?:\\/\\/\\S+$"
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^https?:\\/\\/\\S+$"
+    }
+  }
+}

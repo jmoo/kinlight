@@ -1,0 +1,21 @@
+{
+  "name": "kinlight",
+  "description": "Claude skills for family history, from the Kinlight project",
+  "owner": {
+    "name": "Kinlight",
+    "url": "https://github.com/jmoo/kinlight"
+  },
+  "plugins": [
+    {
+      "name": "kinlight",
+      "description": "Research a family from records, and build it as a Kinlight family folder",
+      "source": "./skills",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://github.com/jmoo/kinlight",
+      "skills": [
+        "./genealogy-research",
+        "./kinlight-family"
+      ]
+    }
+  ]
+}

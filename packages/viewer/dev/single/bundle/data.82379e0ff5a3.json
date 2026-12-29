@@ -1,0 +1,1069 @@
+{
+  "people": [
+    {
+      "id": "mira-wrenfield",
+      "name": "Mira Wrenfield",
+      "short": "Mira",
+      "sex": "f",
+      "living": true,
+      "parents": [
+        {
+          "id": "edwin-wrenfield",
+          "slot": "father"
+        },
+        {
+          "id": "lorna-pellow",
+          "slot": "mother"
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Keeps the family papers, and started this sky.",
+      "order": 1,
+      "light": 0
+    },
+    {
+      "id": "tobin-wrenfield",
+      "name": "Tobin Wrenfield",
+      "short": "Tobin",
+      "sex": "m",
+      "living": true,
+      "parents": [
+        {
+          "id": "edwin-wrenfield",
+          "slot": "father"
+        },
+        {
+          "id": "lorna-pellow",
+          "slot": "mother"
+        }
+      ],
+      "line": "Wrenfield",
+      "order": 2,
+      "light": 0
+    },
+    {
+      "id": "sefa-ashcombe",
+      "name": "Sefa Ashcombe",
+      "sex": "f",
+      "living": true,
+      "parents": [
+        {
+          "id": "jonas-ashcombe",
+          "slot": "father"
+        },
+        {
+          "id": "ada-wrenfield",
+          "slot": "mother"
+        }
+      ],
+      "line": "Ashcombe",
+      "light": 0
+    },
+    {
+      "id": "edwin-wrenfield",
+      "name": "Edwin Arthur Wrenfield",
+      "short": "Edwin Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1951,
+        "month": 4,
+        "day": 2
+      },
+      "died": {
+        "year": 2019,
+        "month": 11,
+        "day": 20
+      },
+      "parents": [
+        {
+          "id": "arthur-wrenfield",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "nell-thorne",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "saltmarsh",
+      "places": [
+        {
+          "id": "gullhaven"
+        },
+        {
+          "id": "brackwater"
+        },
+        {
+          "id": "saltmarsh"
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Schoolteacher who could never stay away from the water.",
+      "tags": [
+        "teacher"
+      ],
+      "light": 3,
+      "story": [
+        "Edwin was born in [Gullhaven](place:gullhaven) and trained as a teacher in [Brackwater](place:brackwater), then came home to teach at the [Saltmarsh](place:saltmarsh) school for thirty-one years. Former pupils remember his *tide tables* chalked in the corner of every blackboard.",
+        "He crewed the lifeboat as a young man, as his father and grandfather had, and gave it up only when his eyes would not let him read the swell. He wrote the first account of the family that anyone kept, in a ruled exercise book that is the start of everything in this sky. His daughter [Mira](person:mira-wrenfield) carries it on."
+      ],
+      "evidenceNote": "His birth, marriage and death are all on record. The stories are his own, from the exercise book.",
+      "sources": [
+        {
+          "title": "Exercise book in Edwin’s hand, about 1985",
+          "note": "Kept by the family."
+        },
+        {
+          "title": "Saltmarsh school log books",
+          "url": "https://example.org/saltmarsh-school"
+        }
+      ]
+    },
+    {
+      "id": "lorna-pellow",
+      "name": "Lorna Pellow",
+      "sex": "f",
+      "living": true,
+      "parents": [
+        {
+          "id": "hugh-pellow",
+          "slot": "father"
+        },
+        {
+          "id": "marian-dunmore",
+          "slot": "mother"
+        }
+      ],
+      "line": "Pellow",
+      "light": 0
+    },
+    {
+      "id": "ada-wrenfield",
+      "name": "Ada Wrenfield",
+      "sex": "f",
+      "born": {
+        "year": 1954
+      },
+      "died": {
+        "year": 2020
+      },
+      "parents": [
+        {
+          "id": "arthur-wrenfield",
+          "slot": "father"
+        },
+        {
+          "id": "nell-thorne",
+          "slot": "mother"
+        }
+      ],
+      "place": "brackwater",
+      "places": [
+        {
+          "id": "gullhaven"
+        },
+        {
+          "id": "brackwater"
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Nurse at the Brackwater infirmary for forty years.",
+      "tags": [
+        "nurse"
+      ],
+      "light": 2,
+      "story": [
+        "Ada left [Gullhaven](place:gullhaven) at seventeen for nurse training and stayed in [Brackwater](place:brackwater) the rest of her life. She married twice; her daughter [Sefa](person:sefa-ashcombe) still has her watch."
+      ]
+    },
+    {
+      "id": "jonas-ashcombe",
+      "name": "Jonas Ashcombe",
+      "sex": "m",
+      "born": {
+        "year": 1950
+      },
+      "died": {
+        "year": 2011
+      },
+      "place": "brackwater",
+      "line": "Ashcombe",
+      "light": 1,
+      "tagline": "Printer, of Brackwater."
+    },
+    {
+      "id": "piers-lane",
+      "name": "Piers Lane",
+      "sex": "m",
+      "born": {
+        "year": 1952,
+        "qualifier": "about"
+      },
+      "light": 0
+    },
+    {
+      "id": "arthur-wrenfield",
+      "name": "Arthur Samuel Wrenfield",
+      "short": "Arthur Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1919,
+        "month": 6,
+        "day": 14
+      },
+      "died": {
+        "year": 1990,
+        "month": 1,
+        "day": 3
+      },
+      "parents": [
+        {
+          "id": "samuel-wrenfield",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "clara-halloran",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "gullhaven",
+      "places": [
+        {
+          "id": "lifeboat-station"
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Coxswain of the Gullhaven lifeboat for twenty-two years.",
+      "tags": [
+        "mariner",
+        "lifeboat"
+      ],
+      "light": 4,
+      "story": [
+        "Arthur went to sea at fourteen on his father’s boat and took the helm of the [Gullhaven lifeboat](place:lifeboat-station) in 1948. Under him the crew launched more than two hundred times; the station’s board lists every one.",
+        "He was quiet about it. Asked once what he remembered of the worst night, he said only that **the sea is not your enemy, it simply does not know you are there**.",
+        "His brother [Kit](person:kit-wrenfield) was lost in 1943, and Arthur named his son for nobody in particular, to spare him a name with a story attached. Read more about the station on the [harbour society’s pages](https://example.org/gullhaven-lifeboat)."
+      ],
+      "evidenceNote": "Births, marriage and death on record; the lifeboat service from the station board and the local paper.",
+      "clippings": [
+        {
+          "source": "Gullhaven Gazette",
+          "date": "12 March 1962",
+          "page": "1",
+          "quote": "The coxswain, Mr A. Wrenfield, brought the boat home at first light with all eleven of the freighter’s crew aboard.",
+          "url": "https://example.org/gazette/1962-03-12"
+        }
+      ],
+      "media": [
+        {
+          "kind": "photo",
+          "title": "The lifeboat leaving the slip",
+          "caption": "A drawing standing in for a photograph, made for this example.",
+          "date": "about 1960",
+          "credit": "Kinlight example",
+          "src": "media/77e550e48e23.webp",
+          "thumb": "media/4f7919b5d709.t.webp",
+          "w": 1200,
+          "h": 900
+        },
+        {
+          "kind": "document",
+          "title": "Service board of the Gullhaven station",
+          "caption": "Every launch from 1871, painted in gold.",
+          "url": "https://example.org/gullhaven-board"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gullhaven lifeboat station service board",
+          "url": "https://example.org/gullhaven-board"
+        },
+        {
+          "title": "Gullhaven Gazette, 12 March 1962",
+          "url": "https://example.org/gazette/1962-03-12"
+        }
+      ]
+    },
+    {
+      "id": "nell-thorne",
+      "name": "Eleanor “Nell” Thorne",
+      "short": "Nell Thorne Wrenfield",
+      "brief": "Nell Wrenfield",
+      "aka": [
+        {
+          "name": "Nell Wrenfield"
+        }
+      ],
+      "sex": "f",
+      "born": {
+        "year": 1922,
+        "month": 9
+      },
+      "died": {
+        "year": 2004
+      },
+      "parents": [
+        {
+          "id": "walter-thorne",
+          "slot": "father",
+          "evidence": "published"
+        },
+        {
+          "id": "edith-moss",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "st-brannoc",
+      "places": [
+        {
+          "id": "hollins-farm"
+        },
+        {
+          "id": "st-brannoc",
+          "note": "Married Arthur here in 1947, and buried here."
+        },
+        {
+          "id": "saltmarsh"
+        }
+      ],
+      "line": "Thorne",
+      "tagline": "Taught three generations of Saltmarsh children to read.",
+      "tags": [
+        "teacher"
+      ],
+      "light": 3,
+      "story": [
+        "Nell never knew her father, who died in the last autumn of the Great War when she was a baby. She grew up at [Hollins Farm](place:hollins-farm) with her mother and grandparents and walked four miles to school.",
+        "She taught at the village school at [St Brannoc](place:st-brannoc) and then at [Saltmarsh](place:saltmarsh), where her son [Edwin](person:edwin-wrenfield) would later teach in the same room. Her *reading cards*, cut from cereal boxes, were still in use in 1980."
+      ],
+      "evidenceNote": "Her father is named in a published parish history; no birth entry for her has been found under the name Thorne.",
+      "wanted": [
+        {
+          "title": "Nell’s birth entry",
+          "note": "Perhaps registered under her mother’s name."
+        }
+      ],
+      "sources": [
+        {
+          "title": "A History of St Brannoc Parish (1961)",
+          "note": "Page 88 names Walter Thorne as her father."
+        }
+      ]
+    },
+    {
+      "id": "hugh-pellow",
+      "name": "Hugh Pellow",
+      "sex": "m",
+      "born": {
+        "year": 1924
+      },
+      "died": {
+        "year": 1999
+      },
+      "parents": [
+        {
+          "id": "jory-pellow",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "pellow-mother",
+          "slot": "mother",
+          "evidence": "family"
+        }
+      ],
+      "place": "hollins-farm",
+      "line": "Pellow",
+      "tagline": "Farmed Hollins after the Thornes left it.",
+      "light": 1
+    },
+    {
+      "id": "marian-dunmore",
+      "name": "Marian Dunmore",
+      "sex": "f",
+      "born": {
+        "year": 1926,
+        "qualifier": "about"
+      },
+      "died": {
+        "year": 2010
+      },
+      "place": "hollins-farm",
+      "line": "Dunmore",
+      "light": 1,
+      "tagline": "Kept bees and the farm accounts."
+    },
+    {
+      "id": "kit-wrenfield",
+      "name": "Christopher “Kit” Wrenfield",
+      "short": "Kit Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1921,
+        "month": 2
+      },
+      "died": {
+        "year": 1943,
+        "month": 11
+      },
+      "parents": [
+        {
+          "id": "samuel-wrenfield",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "clara-halloran",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "the-crossing",
+      "places": [
+        {
+          "id": "gullhaven"
+        },
+        {
+          "id": "new-harbour"
+        },
+        {
+          "id": "the-crossing",
+          "note": "Lost with his ship in November 1943."
+        },
+        {
+          "id": "st-brannoc",
+          "note": "Baptized here in 1921."
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Lost with his ship in the winter of 1943, aged twenty-two.",
+      "tags": [
+        "mariner"
+      ],
+      "light": 2,
+      "story": [
+        "Kit was born at [Gullhaven](place:gullhaven) and served as a deckhand on a merchant ship out of [New Harbour](place:new-harbour). He was lost with all hands in November 1943. He has no grave; his name is on the memorial by the harbour wall."
+      ],
+      "wanted": [
+        {
+          "title": "A photograph of Kit",
+          "note": "The family has none. A crew photograph may survive."
+        }
+      ]
+    },
+    {
+      "id": "samuel-wrenfield",
+      "name": "Samuel Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1888,
+        "month": 2,
+        "day": 9
+      },
+      "died": {
+        "year": 1951
+      },
+      "parents": [
+        {
+          "id": "josiah-wrenfield",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "hester-brack",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "gullhaven",
+      "places": [
+        {
+          "id": "lifeboat-station",
+          "note": "Coxswain from 1921 to 1946."
+        },
+        {
+          "id": "st-brannoc",
+          "note": "Buried in the churchyard."
+        }
+      ],
+      "line": "Wrenfield",
+      "tagline": "Born the year his father drowned; went to sea at twelve.",
+      "tags": [
+        "mariner",
+        "lifeboat"
+      ],
+      "light": 2,
+      "story": [
+        "Samuel was eight months old when the flood of 1888 took his father, [Josiah](person:josiah-wrenfield). He was raised by his mother and her second husband, and went to sea on the fishing boats at twelve. He joined the crew at the [lifeboat station](place:lifeboat-station) in 1910."
+      ]
+    },
+    {
+      "id": "clara-halloran",
+      "name": "Clara Halloran",
+      "sex": "f",
+      "born": {
+        "year": 1890,
+        "qualifier": "about"
+      },
+      "died": {
+        "year": 1960
+      },
+      "place": "saltmarsh",
+      "line": "Halloran",
+      "light": 1,
+      "tagline": "Ran the harbour tea room through two wars."
+    },
+    {
+      "id": "walter-thorne",
+      "name": "Walter Thorne",
+      "sex": "m",
+      "born": {
+        "year": 1890
+      },
+      "died": {
+        "year": 1918,
+        "month": 10
+      },
+      "place": "hollins-farm",
+      "line": "Thorne",
+      "light": 1,
+      "tagline": "Farmer’s son of Hollins; died in the last weeks of the war."
+    },
+    {
+      "id": "edith-moss",
+      "name": "Edith Moss",
+      "sex": "f",
+      "born": {
+        "year": 1893
+      },
+      "died": {
+        "year": 1970
+      },
+      "place": "hollins-farm",
+      "line": "Moss",
+      "light": 0
+    },
+    {
+      "id": "jory-pellow",
+      "name": "Jory Pellow",
+      "sex": "m",
+      "born": {
+        "year": 1899
+      },
+      "died": {
+        "year": 1970
+      },
+      "place": "hollins-farm",
+      "line": "Pellow",
+      "light": 0
+    },
+    {
+      "id": "pellow-mother",
+      "name": "Not yet named",
+      "placeholder": true,
+      "sex": "f",
+      "line": "Pellow",
+      "light": 0,
+      "wanted": [
+        {
+          "title": "Her name",
+          "note": "Hugh’s birth entry should give it."
+        }
+      ]
+    },
+    {
+      "id": "josiah-wrenfield",
+      "name": "Josiah Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1851,
+        "qualifier": "about"
+      },
+      "died": {
+        "year": 1888,
+        "month": 10,
+        "day": 17
+      },
+      "parents": [
+        {
+          "id": "thomas-wrenfield",
+          "slot": "father",
+          "evidence": "trees"
+        },
+        {
+          "id": "mary-ann-gale",
+          "slot": "mother",
+          "evidence": "published"
+        }
+      ],
+      "place": "gullhaven",
+      "line": "Wrenfield",
+      "tagline": "Drowned going out to a stranded collier in the flood of 1888.",
+      "tags": [
+        "mariner",
+        "lifeboat",
+        "flood-1888"
+      ],
+      "light": 4,
+      "story": [
+        "Josiah was one of the first volunteers when the Gullhaven lifeboat station opened in 1871. On the night of 17 October 1888 the river and the spring tide met, and the estuary rose over the town.",
+        "The boat went out to a collier aground on the bar. It reached her, took off five men, and was overturned on the way back. Josiah and two others did not come home. His son Samuel was eight months old.",
+        "*The Gazette* printed the crew’s names in a black border. A plaque on the station still carries them."
+      ],
+      "evidenceNote": "His death and the wreck are on record in the Gazette and the station board. His father’s name comes only from compiled trees.",
+      "clippings": [
+        {
+          "source": "Gullhaven Gazette",
+          "date": "20 October 1888",
+          "page": "3",
+          "quote": "Of the brave men who put off in the lifeboat, three are lost: Josiah Wrenfield, Amos Treve and Bartholomew Quill.",
+          "url": "https://example.org/gazette/1888-10-20"
+        },
+        {
+          "source": "Brackwater Courier",
+          "date": "24 October 1888",
+          "quote": "The town has opened a subscription for the widows and children of the lifeboat crew."
+        }
+      ],
+      "media": [
+        {
+          "kind": "grave",
+          "title": "Memorial plaque, Gullhaven station",
+          "caption": "No body was recovered; the plaque is his only memorial.",
+          "url": "https://example.org/gullhaven-plaque"
+        }
+      ],
+      "wanted": [
+        {
+          "title": "Thomas Wrenfield’s will",
+          "note": "Would settle whether Josiah was his son."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gullhaven Gazette, 20 October 1888",
+          "url": "https://example.org/gazette/1888-10-20"
+        },
+        {
+          "title": "Compiled family tree, Wrenfield of the estuary",
+          "note": "Names Thomas as his father, without a source."
+        }
+      ]
+    },
+    {
+      "id": "hester-brack",
+      "name": "Hester Brack",
+      "aka": [
+        {
+          "name": "Hester Wrenfield"
+        },
+        {
+          "name": "Hester Dunmore"
+        }
+      ],
+      "sex": "f",
+      "born": {
+        "year": 1855,
+        "month": 7
+      },
+      "died": {
+        "year": 1931
+      },
+      "place": "gullhaven",
+      "line": "Brack",
+      "tagline": "Widowed by the flood; kept the family and the net loft going.",
+      "tags": [
+        "flood-1888"
+      ],
+      "light": 3,
+      "story": [
+        "Hester was a net-maker’s daughter. Left with a baby after the flood, she took over a net loft on the quay and ran it for thirty years.",
+        "In 1890 she married Owen Dunmore, a widower, and their daughter Rose was born the next year. Her grandchildren remembered her as *the lady who never sat down*."
+      ],
+      "media": [
+        {
+          "kind": "photo",
+          "title": "Hester in her later years",
+          "caption": "A drawing standing in for a studio portrait.",
+          "credit": "Kinlight example",
+          "src": "media/01809299b8f4.webp",
+          "thumb": "media/520b0ead1d3b.t.webp",
+          "w": 1200,
+          "h": 900
+        }
+      ],
+      "sources": [
+        {
+          "title": "Gullhaven trade directory, 1895",
+          "url": "https://example.org/directory-1895"
+        }
+      ]
+    },
+    {
+      "id": "owen-dunmore",
+      "name": "Owen Dunmore",
+      "sex": "m",
+      "born": {
+        "year": 1850
+      },
+      "died": {
+        "year": 1920
+      },
+      "place": "gullhaven",
+      "line": "Dunmore",
+      "light": 1,
+      "tagline": "Cooper on the quay; married Hester in 1890."
+    },
+    {
+      "id": "rose-dunmore",
+      "name": "Rose Dunmore",
+      "sex": "f",
+      "born": {
+        "year": 1891
+      },
+      "died": {
+        "year": 1975
+      },
+      "parents": [
+        {
+          "id": "owen-dunmore",
+          "slot": "father",
+          "evidence": "record"
+        },
+        {
+          "id": "hester-brack",
+          "slot": "mother",
+          "evidence": "record"
+        }
+      ],
+      "place": "new-harbour",
+      "places": [
+        {
+          "id": "gullhaven"
+        },
+        {
+          "id": "new-harbour"
+        }
+      ],
+      "line": "Dunmore",
+      "tagline": "Crossed the sea in 1912 and wrote home every month for sixty years.",
+      "tags": [
+        "emigrated"
+      ],
+      "light": 2,
+      "story": [
+        "Rose grew up in [Gullhaven](place:gullhaven) and sailed for [New Harbour](place:new-harbour) in 1912, and married there. Her letters to [Samuel](person:samuel-wrenfield), her half-brother, are the best record of the family between the wars."
+      ]
+    },
+    {
+      "id": "lettie-wrenfield",
+      "name": "Lettice Wrenfield",
+      "short": "Lettie Wrenfield",
+      "sex": "f",
+      "born": {
+        "year": 1857
+      },
+      "died": {
+        "year": 1940,
+        "qualifier": "after"
+      },
+      "parents": [
+        {
+          "id": "thomas-wrenfield",
+          "slot": "father",
+          "evidence": "trees"
+        },
+        {
+          "id": "mary-ann-gale",
+          "slot": "mother",
+          "evidence": "published"
+        }
+      ],
+      "place": "new-harbour",
+      "line": "Wrenfield",
+      "tags": [
+        "emigrated"
+      ],
+      "light": 1,
+      "tagline": "Went over the sea as a servant and was not heard of after 1940."
+    },
+    {
+      "id": "thomas-wrenfield",
+      "name": "Thomas Wrenfield",
+      "sex": "m",
+      "born": {
+        "year": 1820,
+        "qualifier": "about"
+      },
+      "died": {
+        "year": 1880,
+        "qualifier": "before"
+      },
+      "place": "saltmarsh",
+      "places": [
+        {
+          "id": "st-brannoc",
+          "note": "Buried in the churchyard, by the north wall."
+        }
+      ],
+      "line": "Wrenfield",
+      "light": 1,
+      "tagline": "Ferryman across the estuary."
+    },
+    {
+      "id": "mary-ann-gale",
+      "name": "Mary Ann Gale",
+      "sex": "f",
+      "born": {
+        "year": 1824
+      },
+      "died": {
+        "year": 1899
+      },
+      "place": "saltmarsh",
+      "places": [
+        {
+          "id": "st-brannoc"
+        }
+      ],
+      "line": "Gale",
+      "light": 1,
+      "tagline": "Ferryman’s wife, then ferry-keeper herself."
+    },
+    {
+      "id": "bartholomew-quill",
+      "name": "Bartholomew Quill",
+      "sex": "m",
+      "born": {
+        "year": 1860,
+        "qualifier": "about"
+      },
+      "died": {
+        "year": 1888,
+        "month": 10,
+        "day": 17
+      },
+      "place": "gullhaven",
+      "tags": [
+        "lifeboat",
+        "flood-1888"
+      ],
+      "light": 1,
+      "tagline": "Lost with Josiah in the lifeboat. No family of his is known here."
+    }
+  ],
+  "ties": [
+    {
+      "a": "ada-wrenfield",
+      "b": "jonas-ashcombe",
+      "kind": "married",
+      "from": {
+        "year": 1980
+      }
+    },
+    {
+      "a": "ada-wrenfield",
+      "b": "piers-lane",
+      "kind": "married",
+      "ended": "divorce",
+      "from": {
+        "year": 1975
+      },
+      "to": {
+        "year": 1978
+      }
+    },
+    {
+      "a": "arthur-wrenfield",
+      "b": "nell-thorne",
+      "kind": "married"
+    },
+    {
+      "a": "clara-halloran",
+      "b": "samuel-wrenfield",
+      "kind": "married"
+    },
+    {
+      "a": "edith-moss",
+      "b": "walter-thorne",
+      "kind": "married"
+    },
+    {
+      "a": "edwin-wrenfield",
+      "b": "lorna-pellow",
+      "kind": "married",
+      "from": {
+        "year": 1984
+      }
+    },
+    {
+      "a": "hester-brack",
+      "b": "josiah-wrenfield",
+      "kind": "married",
+      "from": {
+        "year": 1876
+      },
+      "to": {
+        "year": 1888
+      }
+    },
+    {
+      "a": "hester-brack",
+      "b": "owen-dunmore",
+      "kind": "married",
+      "from": {
+        "year": 1890
+      }
+    },
+    {
+      "a": "hugh-pellow",
+      "b": "marian-dunmore",
+      "kind": "married"
+    },
+    {
+      "a": "mary-ann-gale",
+      "b": "thomas-wrenfield",
+      "kind": "married",
+      "from": {
+        "year": 1846
+      }
+    }
+  ],
+  "places": {
+    "gullhaven": {
+      "name": "Gullhaven",
+      "region": "The Estuary",
+      "kind": "port",
+      "lat": 50.7605,
+      "lon": 0.1565,
+      "backdrop": {
+        "src": "media/cfa34748d439.webp",
+        "w": 1200,
+        "h": 900,
+        "credit": "Drawn for this example"
+      },
+      "streets": "streets/c0e6e4594e4d.json"
+    },
+    "lifeboat-station": {
+      "name": "Gullhaven lifeboat station",
+      "short": "Lifeboat station",
+      "region": "The Estuary",
+      "kind": "other",
+      "lat": 50.7606,
+      "lon": 0.1556,
+      "within": "gullhaven"
+    },
+    "saltmarsh": {
+      "name": "Saltmarsh",
+      "region": "The Estuary",
+      "kind": "town",
+      "lat": 50.774,
+      "lon": 0.1545
+    },
+    "hollins-farm": {
+      "name": "Hollins Farm",
+      "region": "The Downs",
+      "kind": "farm",
+      "lat": 50.7915,
+      "lon": 0.176,
+      "area": [
+        {
+          "rings": [
+            [
+              [
+                0.172,
+                50.7898
+              ],
+              [
+                0.1795,
+                50.7893
+              ],
+              [
+                0.1806,
+                50.7921
+              ],
+              [
+                0.1784,
+                50.7939
+              ],
+              [
+                0.1731,
+                50.7936
+              ],
+              [
+                0.1716,
+                50.7915
+              ],
+              [
+                0.172,
+                50.7898
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "st-brannoc": {
+      "name": "St Brannoc",
+      "region": "The Downs",
+      "kind": "church",
+      "lat": 50.793,
+      "lon": 0.188
+    },
+    "brackwater": {
+      "name": "Brackwater",
+      "kind": "city",
+      "lat": 50.9,
+      "lon": 0.2
+    },
+    "new-harbour": {
+      "name": "New Harbour",
+      "region": "Over the sea",
+      "kind": "town",
+      "lat": 44.145,
+      "lon": -64.52
+    },
+    "the-crossing": {
+      "name": "The open sea",
+      "kind": "sea",
+      "lat": 52,
+      "lon": -28
+    }
+  },
+  "tags": {
+    "mariner": {
+      "label": "Mariners",
+      "group": "Lives",
+      "order": 1
+    },
+    "lifeboat": {
+      "label": "Lifeboat crew",
+      "group": "Lives",
+      "order": 2
+    },
+    "teacher": {
+      "label": "Teachers",
+      "group": "Lives",
+      "order": 3
+    },
+    "nurse": {
+      "label": "Nurses",
+      "group": "Lives",
+      "order": 4
+    },
+    "emigrated": {
+      "label": "Crossed the sea",
+      "group": "Lives",
+      "order": 5
+    },
+    "flood-1888": {
+      "label": "The flood of 1888",
+      "group": "Events",
+      "order": 10
+    }
+  }
+}

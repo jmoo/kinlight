@@ -1,0 +1,28 @@
+:root {
+  --ink: #0b0d18;
+  --soft: #5a5546;
+  --paper: #f2ecdd;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: #d9d6cd;
+  color: var(--ink);
+  font-family: var(--serif);
+}
+
+@media print {
+  html,
+  body {
+    background: var(--paper);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

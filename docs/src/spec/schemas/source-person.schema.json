@@ -1,0 +1,508 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:source-person:2",
+  "title": "source-person",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "short": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brief": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aka": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sex": {
+      "type": "string",
+      "enum": [
+        "f",
+        "m",
+        "x"
+      ]
+    },
+    "born": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        {
+          "type": "string",
+          "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+        }
+      ]
+    },
+    "died": {
+      "anyOf": [
+        {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        {
+          "type": "string",
+          "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+        }
+      ]
+    },
+    "living": {
+      "type": "boolean"
+    },
+    "publish": {
+      "type": "string",
+      "enum": [
+        "name-only",
+        "tree",
+        "tagline",
+        "full"
+      ]
+    },
+    "placeholder": {
+      "type": "boolean"
+    },
+    "view_as": {
+      "type": "boolean"
+    },
+    "father": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "evidence": {
+              "type": "string",
+              "enum": [
+                "record",
+                "published",
+                "inferred",
+                "trees",
+                "family"
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        }
+      ]
+    },
+    "mother": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "evidence": {
+              "type": "string",
+              "enum": [
+                "record",
+                "published",
+                "inferred",
+                "trees",
+                "family"
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "id"
+          ],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        }
+      ]
+    },
+    "partners": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "married",
+                  "engaged",
+                  "partner"
+                ]
+              },
+              "ended": {
+                "type": "string",
+                "enum": [
+                  "divorce",
+                  "annulment",
+                  "separation",
+                  "death",
+                  "unknown"
+                ]
+              },
+              "from": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 9999
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+                  }
+                ]
+              },
+              "to": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 9999
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+                  }
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "patternProperties": {
+              "^x-": {}
+            }
+          }
+        ]
+      }
+    },
+    "raised_by": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "guardian",
+                  "adoptive",
+                  "foster",
+                  "step"
+                ]
+              },
+              "from": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 9999
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+                  }
+                ]
+              },
+              "to": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 1000,
+                    "maximum": 9999
+                  },
+                  {
+                    "type": "string",
+                    "pattern": "^(?:(?:(?:about|before|after) )?(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?|(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?\\.\\.(?!0000)\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)$"
+                  }
+                ]
+              },
+              "note": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "patternProperties": {
+              "^x-": {}
+            }
+          }
+        ]
+      }
+    },
+    "constellation": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "place": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "anyOf": [
+          {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "note": {
+                "type": "string",
+                "pattern": "^\\s*\\S(?:[^\\r\\n]{0,198}\\S)?\\s*$"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false,
+            "patternProperties": {
+              "^x-": {}
+            }
+          }
+        ]
+      }
+    },
+    "line": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tagline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "order": {
+      "type": "number"
+    },
+    "light": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
+    },
+    "evidence_note": {
+      "type": "string",
+      "minLength": 1
+    },
+    "clippings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "date": {
+            "type": "string"
+          },
+          "page": {
+            "type": "string"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?:\\/\\/\\S+$"
+          }
+        },
+        "required": [
+          "source",
+          "quote"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    },
+    "media": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "photo",
+              "document",
+              "grave",
+              "object",
+              "book",
+              "map",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "caption": {
+            "type": "string"
+          },
+          "date": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?:\\/\\/\\S+$"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    },
+    "wanted": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?:\\/\\/\\S+$"
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "additionalProperties": false,
+  "patternProperties": {
+    "^x-": {}
+  }
+}

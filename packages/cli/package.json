@@ -1,0 +1,52 @@
+{
+  "name": "kinlight",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Check, compile and serve a Kinlight family: a family tree drawn as a night sky.",
+  "homepage": "https://jmoo.github.io/kinlight/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmoo/kinlight.git",
+    "directory": "packages/cli"
+  },
+  "bugs": "https://github.com/jmoo/kinlight/issues",
+  "keywords": [
+    "cli",
+    "family-history",
+    "family-tree",
+    "genealogy"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "bin": {
+    "kinlight": "dist/kinlight.js"
+  },
+  "files": [
+    "dist",
+    "viewer",
+    "example"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@kinlight/schema": "*",
+    "mdast-util-from-markdown": "^2.0.2",
+    "sharp": "^0.34.0",
+    "yaml": "^2.6.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/mdast": "^4.0.4",
+    "@types/node": "^22.20.7",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

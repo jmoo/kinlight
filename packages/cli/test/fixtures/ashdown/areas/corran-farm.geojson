@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Home field" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [[0.4012344, 52.1101], [0.4031, 52.1101], [0.4031, 52.1115], [0.4012344, 52.1101]]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Fen pasture", "approximate": true, "stroke": "#336699" },
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [[[0.405, 52.112, 3], [0.409, 52.112, 3], [0.409, 52.116, 3], [0.405, 52.112, 3]]]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+/.claude/
+.kinlight/
+.wrangler/
+_site/
+node_modules/
+dist/
+result
+result-*
+/docs/book/
+*.tsbuildinfo
+.DS_Store

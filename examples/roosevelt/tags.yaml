@@ -1,0 +1,37 @@
+# Every tag here is applied only where a listed source states it.
+
+president: { label: Presidents, group: Offices, order: 1 }
+first-lady: { label: First Ladies, group: Offices, order: 2 }
+vice-president: { label: Vice Presidents, group: Offices, order: 3 }
+governor: { label: Governors, group: Offices, order: 4 }
+congress: { label: Members of Congress, group: Offices, order: 5 }
+state-legislature: { label: State legislators, group: Offices, order: 6 }
+assistant-secretary-of-the-navy: { label: Assistant Secretaries of the Navy, group: Offices, order: 7 }
+diplomat: { label: Diplomats, group: Offices, order: 8 }
+alderman: { label: Aldermen, group: Offices, order: 9 }
+mayor: { label: Mayors, group: Offices, order: 10 }
+
+revolution: { label: American Revolution, group: Wars, order: 1 }
+civil-war-union: { label: "Civil War, Union side", group: Wars, order: 2 }
+civil-war-confederate: { label: "Civil War, Confederate side", group: Wars, order: 3 }
+spanish-american-war: { label: Spanish–American War, group: Wars, order: 4 }
+ww1: { label: World War I, group: Wars, order: 5 }
+ww2: { label: World War II, group: Wars, order: 6 }
+
+author: { label: Authors, group: Lives, order: 1 }
+naturalist: { label: Naturalists and conservationists, group: Lives, order: 2 }
+explorer: { label: Explorers, group: Lives, order: 3 }
+merchant: { label: Merchants, group: Lives, order: 4 }
+banker: { label: Bankers, group: Lives, order: 5 }
+planter: { label: Planters, group: Lives, order: 6 }
+physician: { label: Physicians and nurses, group: Lives, order: 7 }
+journalist: { label: Journalists, group: Lives, order: 8 }
+reformer: { label: Reformers and activists, group: Lives, order: 9 }
+philanthropist: { label: Philanthropists, group: Lives, order: 10 }
+aviator: { label: Aviators, group: Lives, order: 11 }
+intelligence: { label: Intelligence officers, group: Lives, order: 12 }
+actor: { label: Actors and broadcasters, group: Lives, order: 13 }
+enslaver: { label: Enslavers, group: Lives, order: 14 }
+
+nobel-prize: { label: Nobel Prize, group: Honors, order: 1 }
+medal-of-honor: { label: Medal of Honor, group: Honors, order: 2 }

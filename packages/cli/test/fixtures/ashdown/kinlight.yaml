@@ -1,0 +1,13 @@
+kinlight: 2
+title: The Ashdowns
+subtitle: an invented family for kinlight's tests
+description: |
+  Three generations of *entirely fictional* people, made up for
+  [the test suite](https://example.org/kinlight).
+living:
+  show: name-only
+home: wexley
+start: [harriet-ashdown]
+regions: [Fenmoor]
+links:
+  - { label: About this family, url: https://example.org/ashdowns }

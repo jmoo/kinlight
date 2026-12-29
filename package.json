@@ -1,0 +1,31 @@
+{
+  "name": "kinlight-workspace",
+  "private": true,
+  "type": "module",
+  "description": "Kinlight: a family tree drawn as a night sky.",
+  "homepage": "https://jmoo.github.io/kinlight/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmoo/kinlight.git"
+  },
+  "bugs": "https://github.com/jmoo/kinlight/issues",
+  "keywords": [
+    "family-history",
+    "family-tree",
+    "genealogy"
+  ],
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "docs:pictures": "node docs/tools/capture.mjs",
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "schemas": "npm run schemas -w @kinlight/schema"
+  },
+  "license": "AGPL-3.0-or-later"
+}

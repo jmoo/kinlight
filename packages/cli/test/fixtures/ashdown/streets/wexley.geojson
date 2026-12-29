@@ -1,0 +1,6 @@
+{"type":"FeatureCollection","credit":"Drawn for the tests","features":[
+{"type":"Feature","properties":{"kind":"water","name":"River Wex"},"geometry":{"type":"LineString","coordinates":[[0.38,52.09],[0.39,52.095],[0.4,52.097],[0.42,52.1]]}},
+{"type":"Feature","properties":{"kind":"track"},"geometry":{"type":"LineString","coordinates":[[0.401,52.108],[0.403,52.111],[0.405,52.112]]}},
+{"type":"Feature","properties":{"kind":"minor","name":"Mill Lane"},"geometry":{"type":"LineString","coordinates":[[0.398,52.1],[0.4,52.102],[0.401,52.108]]}},
+{"type":"Feature","properties":{"kind":"major","name":"Fen Road"},"geometry":{"type":"MultiLineString","coordinates":[[[0.37,52.1],[0.385,52.1005],[0.4,52.101]],[[0.4,52.101],[0.415,52.104],[0.43,52.11]]]}}
+]}

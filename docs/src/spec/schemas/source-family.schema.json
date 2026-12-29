@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:source-family:2",
+  "title": "source-family",
+  "type": "object",
+  "properties": {
+    "kinlight": {
+      "type": "number",
+      "const": 2
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "anchor": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "home": {
+      "type": "string",
+      "maxLength": 64,
+      "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "living": {
+      "default": {},
+      "type": "object",
+      "properties": {
+        "show": {
+          "default": "name-only",
+          "type": "string",
+          "enum": [
+            "name-only",
+            "tree",
+            "tagline",
+            "full"
+          ]
+        },
+        "unmarked": {
+          "default": "living",
+          "type": "string",
+          "enum": [
+            "living",
+            "not-living"
+          ]
+        },
+        "presumed_dead_after": {
+          "default": 110,
+          "anyOf": [
+            {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "string",
+              "const": "never"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "patternProperties": {
+        "^x-": {}
+      }
+    },
+    "date_style": {
+      "default": "day-month-year",
+      "type": "string",
+      "enum": [
+        "day-month-year",
+        "month-day-year",
+        "ap"
+      ]
+    },
+    "start": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https?:\\/\\/\\S+$"
+          }
+        },
+        "required": [
+          "label",
+          "url"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    },
+    "constellations": {
+      "minItems": 2,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "subtitle": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "anchor": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "home": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "start": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "maxLength": 64,
+              "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "anchor"
+        ],
+        "additionalProperties": false,
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    }
+  },
+  "required": [
+    "kinlight",
+    "title"
+  ],
+  "additionalProperties": false,
+  "patternProperties": {
+    "^x-": {}
+  }
+}

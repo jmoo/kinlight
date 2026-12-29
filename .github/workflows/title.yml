@@ -1,0 +1,29 @@
+# The PR title is a Conventional Commit (CONTRIBUTING.md): PRs are squashed, so
+# the title is the commit that lands on master.
+#
+# Its own workflow because it is the one check that re-runs on `edited`, which
+# fires on every title and body change and would rerun all of ci.yml.
+#
+# ⚠️ Renaming the `commits` job renames the check. If a ruleset requires it,
+# every open PR then blocks on a context that no longer reports.
+name: title
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions: {}
+
+jobs:
+  commits:
+    runs-on: ubuntu-latest
+    steps:
+      - name: title is a Conventional Commit
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          pattern='^(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([A-Za-z0-9._/-]+\))?!?: .+'
+          if ! printf '%s\n' "$TITLE" | grep -Eq "$pattern"; then
+            echo "::error::PR title must be a Conventional Commit, e.g. 'fix(viewer): ...'; see CONTRIBUTING.md"
+            exit 1
+          fi

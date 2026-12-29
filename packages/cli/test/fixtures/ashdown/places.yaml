@@ -1,0 +1,57 @@
+wexley:
+  name: Wexley, Fenmoor
+  region: Fenmoor
+  kind: town
+  lat: 52.1
+  lon: 0.4
+  within: fenmoor
+  backdrop:
+    file: media/wexley.png
+    credit: Drawn for the tests
+  streets: streets/wexley.geojson
+  maps:
+    - file: media/wexley-1902.png
+      title: Plan of Wexley
+      year: 1902
+      credit: Drawn for the tests
+      points:
+        - { x: 10, y: 10, lat: 52.10414, lon: 0.391676 }
+        - { x: 112, y: 8, lat: 52.103588, lon: 0.409556 }
+        - { x: 108, y: 84, lat: 52.0955, lon: 0.407925 }
+        - { x: 6, y: 80, lat: 52.096642, lon: 0.390118 }
+  short: Wexley
+corran-farm:
+  name: Corran Farm
+  region: Fenmoor
+  kind: farm
+  within: wexley
+  area: areas/corran-farm.geojson
+  tagline: A tenant farm on the fen edge, a mile out of Wexley.
+  story: places/corran-farm.md
+  media:
+    - file: media/corran.png
+      kind: photo
+      title: The farmhouse from the lane
+      credit: Drawn for the tests
+  sources:
+    - title: Corran estate rent book (invented)
+wexley-churchyard:
+  name: St Wenna's Churchyard, Wexley
+  region: Fenmoor
+  kind: cemetery
+  lat: 52.102
+  lon: 0.403
+  within: wexley
+wexley-mill:
+  name: Wexley Mill
+  region: Fenmoor
+  kind: building
+  lat: 52.099
+  lon: 0.396
+  within: wexley
+fenmoor:
+  name: Fenmoor
+  region: Fenmoor
+  kind: county
+  lat: 52.15
+  lon: 0.45

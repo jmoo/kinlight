@@ -1,0 +1,17 @@
+[book]
+description = "Draw your family tree as a night sky, with each story and its evidence, and share it with your family."
+language = "en"
+src = "src"
+title = "Kinlight"
+
+# The repository and published addresses live here and nowhere else in the
+# book's configuration. Pages that show commands spell `github:jmoo/kinlight`.
+[output.html]
+additional-css = ["theme/kinlight.css"]
+additional-js = ["theme/kinlight.js"]
+default-theme = "light"
+edit-url-template = "https://github.com/jmoo/kinlight/edit/master/docs/{path}"
+git-repository-url = "https://github.com/jmoo/kinlight"
+no-section-label = true
+preferred-dark-theme = "navy"
+site-url = "/kinlight/docs/"

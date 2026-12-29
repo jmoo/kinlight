@@ -1,0 +1,306 @@
+# Places the Roosevelts and their families are most associated with.
+# Coordinates are approximate, to about a kilometer.
+
+new-amsterdam:
+  name: New Amsterdam (Lower Manhattan)
+  region: New York City
+  kind: port
+  lat: 40.704
+  lon: -74.013
+  within: manhattan
+
+manhattan:
+  name: New York City (Manhattan)
+  region: New York City
+  kind: city
+  lat: 40.754
+  lon: -73.984
+
+esopus:
+  name: Esopus (Kingston), New York
+  region: Hudson Valley
+  kind: town
+  lat: 41.927
+  lon: -74.0
+
+oyster-bay:
+  name: Oyster Bay, New York
+  region: Long Island
+  kind: town
+  lat: 40.872
+  lon: -73.531
+
+sagamore-hill:
+  name: Sagamore Hill, Oyster Bay, New York
+  region: Long Island
+  kind: farm
+  lat: 40.886
+  lon: -73.498
+  within: oyster-bay
+  area: areas/sagamore-hill.geojson
+  tagline: Theodore Roosevelt's home at Oyster Bay, where he raised his children and died.
+  story: places/sagamore-hill.md
+  sources:
+    - title: National Park Service, Sagamore Hill National Historic Site
+      url: https://www.nps.gov/sahi/index.htm
+      note: The house as a national historic site, kept by the Park Service.
+    - title: National Park Service, Theodore Roosevelt Biography
+      url: https://www.nps.gov/articles/000/theodore-roosevelt-biography.htm
+      note: The children raised here, and his death here in January 1919.
+    - title: Theodore Roosevelt Center, Edith Roosevelt
+      url: https://www.theodorerooseveltcenter.org/theodore-roosevelt-encyclopedia/family-and-friends/edith-roosevelt/
+      note: Edith raising Alice and her own five children here.
+    - title: National Park Service, Theodore Roosevelt Jr.
+      url: https://www.nps.gov/people/theodore-roosevelt-jr.htm
+      note: Ted's birth here in 1887, and Old Orchard, built in 1938.
+    - title: National Park Service, Ethel Roosevelt Derby
+      url: https://www.nps.gov/people/ethel-roosevelt-derby.htm
+      note: Ethel's work to make Sagamore Hill a national historic site.
+
+youngs-memorial-cemetery:
+  name: Youngs Memorial Cemetery, Oyster Bay, New York
+  region: Long Island
+  kind: cemetery
+  lat: 40.870
+  lon: -73.506
+  within: oyster-bay
+
+sayville:
+  name: Sayville, New York
+  region: Long Island
+  kind: town
+  lat: 40.736
+  lon: -73.082
+
+hyde-park:
+  name: Hyde Park, New York
+  region: Hudson Valley
+  kind: town
+  lat: 41.785
+  lon: -73.933
+  streets: streets/hyde-park.geojson
+
+springwood:
+  name: Springwood, Hyde Park, New York
+  region: Hudson Valley
+  kind: farm
+  lat: 41.767
+  lon: -73.936
+  within: hyde-park
+  tagline: The Roosevelt estate at Hyde Park where Franklin Roosevelt was born, grew up and is buried.
+  story: places/springwood.md
+  sources:
+    - title: National Park Service, Home of Franklin D. Roosevelt National Historic Site
+      url: https://www.nps.gov/hofr/index.htm
+      note: The estate as a national historic site, kept by the Park Service.
+    - title: Wikipedia, James Roosevelt I
+      url: https://en.wikipedia.org/wiki/James_Roosevelt_I
+      note: The purchase of Springwood after Mount Hope burned in 1866.
+    - title: Wikipedia, Sara Ann Delano Roosevelt
+      url: https://en.wikipedia.org/wiki/Sara_Ann_Delano_Roosevelt
+      note: The marriage in 1880, Franklin's birth here in 1882, and Sara's life here until her death in 1941.
+    - title: National Park Service, Franklin D. Roosevelt
+      url: https://www.nps.gov/people/franklin-d-roosevelt.htm
+      note: Franklin's boyhood here and his grave in the rose garden.
+    - title: National Park Service, Eleanor Roosevelt
+      url: https://www.nps.gov/people/eleanor-roosevelt.htm
+      note: Eleanor's grave beside Franklin's.
+
+val-kill:
+  name: Val-Kill, Hyde Park, New York
+  region: Hudson Valley
+  kind: building
+  lat: 41.763
+  lon: -73.899
+  within: hyde-park
+
+st-james-hyde-park:
+  name: St. James Church, Hyde Park, New York
+  region: Hudson Valley
+  kind: church
+  lat: 41.801
+  lon: -73.938
+  within: hyde-park
+
+mount-hope:
+  name: Mount Hope, near Poughkeepsie, New York
+  region: Hudson Valley
+  kind: farm
+  lat: 41.73
+  lon: -73.94
+
+algonac:
+  name: Algonac, Balmville, near Newburgh, New York
+  region: Hudson Valley
+  kind: farm
+  lat: 41.531
+  lon: -74.017
+
+tivoli:
+  name: Tivoli, New York
+  region: Hudson Valley
+  kind: town
+  lat: 42.06
+  lon: -73.909
+
+albany:
+  name: Albany, New York
+  region: Upstate New York
+  kind: city
+  lat: 42.653
+  lon: -73.757
+
+henderson-house:
+  name: Henderson House, Jordanville, Herkimer County, New York
+  region: Upstate New York
+  kind: farm
+  lat: 42.918
+  lon: -74.945
+
+chestnut-hill:
+  name: Chestnut Hill, Massachusetts
+  region: New England
+  kind: town
+  lat: 42.33
+  lon: -71.166
+
+boston:
+  name: Boston, Massachusetts
+  region: New England
+  kind: city
+  lat: 42.358
+  lon: -71.06
+
+norwich:
+  name: Norwich, Connecticut
+  region: New England
+  kind: town
+  lat: 41.524
+  lon: -72.076
+
+farmington:
+  name: Farmington, Connecticut
+  region: New England
+  kind: town
+  lat: 41.72
+  lon: -72.832
+
+avon:
+  name: Avon, Connecticut
+  region: New England
+  kind: town
+  lat: 41.81
+  lon: -72.83
+
+hartford:
+  name: Hartford, Connecticut
+  region: New England
+  kind: city
+  lat: 41.764
+  lon: -72.685
+
+washington:
+  name: Washington, D.C.
+  region: Washington
+  kind: city
+  lat: 38.898
+  lon: -77.036
+
+savannah:
+  name: Savannah, Georgia
+  region: Georgia
+  kind: port
+  lat: 32.081
+  lon: -81.091
+
+roswell:
+  name: Roswell, Georgia
+  region: Georgia
+  kind: town
+  lat: 34.023
+  lon: -84.362
+
+bulloch-hall:
+  name: Bulloch Hall, Roswell, Georgia
+  region: Georgia
+  kind: farm
+  lat: 34.015
+  lon: -84.368
+  within: roswell
+
+warm-springs:
+  name: Warm Springs, Georgia
+  region: Georgia
+  kind: town
+  lat: 32.89
+  lon: -84.681
+
+cincinnati:
+  name: Cincinnati, Ohio
+  region: Across America
+  kind: city
+  lat: 39.103
+  lon: -84.512
+
+miami-beach:
+  name: Miami Beach, Florida
+  region: Across America
+  kind: city
+  lat: 25.79
+  lon: -80.13
+
+phoenix:
+  name: Phoenix, Arizona
+  region: Across America
+  kind: city
+  lat: 33.448
+  lon: -112.074
+
+newport-beach:
+  name: Newport Beach, California
+  region: Across America
+  kind: town
+  lat: 33.619
+  lon: -117.929
+
+fort-richardson:
+  name: Fort Richardson, Alaska
+  region: Across America
+  kind: other
+  lat: 61.256
+  lon: -149.692
+
+campobello:
+  name: Campobello Island, New Brunswick
+  region: Abroad
+  kind: other
+  lat: 44.875
+  lon: -66.95
+
+liverpool:
+  name: Liverpool, England
+  region: Abroad
+  kind: port
+  lat: 53.408
+  lon: -2.991
+
+chamery:
+  name: Chamery, near Coulonges-en-Tardenois, France
+  region: Abroad
+  kind: farm
+  lat: 49.16
+  lon: 3.6
+
+normandy:
+  name: Utah Beach and Colleville-sur-Mer, Normandy, France
+  region: Abroad
+  kind: other
+  lat: 49.36
+  lon: -0.85
+
+hong-kong:
+  name: Hong Kong
+  region: Abroad
+  kind: port
+  lat: 22.3
+  lon: 114.17

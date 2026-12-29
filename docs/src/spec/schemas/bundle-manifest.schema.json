@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:bundle-manifest:3",
+  "title": "bundle-manifest",
+  "type": "object",
+  "properties": {
+    "kinlight": {
+      "type": "string",
+      "const": "bundle"
+    },
+    "version": {
+      "type": "number",
+      "const": 3
+    },
+    "generated": {
+      "type": "string"
+    },
+    "generator": {
+      "type": "string"
+    },
+    "family": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "subtitle": {
+          "type": "string"
+        },
+        "description": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "anchor": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "home": {
+          "type": "string",
+          "maxLength": 64,
+          "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "start": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 64,
+            "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?:\\/\\/\\S+$"
+              }
+            },
+            "required": [
+              "label",
+              "url"
+            ]
+          }
+        },
+        "dateStyle": {
+          "type": "string",
+          "enum": [
+            "day-month-year",
+            "month-day-year",
+            "ap"
+          ]
+        },
+        "constellations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "title": {
+                "type": "string"
+              },
+              "subtitle": {
+                "type": "string"
+              },
+              "description": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "anchor": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "home": {
+                "type": "string",
+                "maxLength": 64,
+                "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "start": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "maxLength": 64,
+                  "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "anchor"
+            ]
+          }
+        }
+      },
+      "required": [
+        "title"
+      ]
+    },
+    "data": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-][A-Za-z0-9._-]*(?:\\/[A-Za-z0-9_-][A-Za-z0-9._-]*)*$"
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "people": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        },
+        "media": {
+          "type": "integer",
+          "minimum": -9007199254740991,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "people",
+        "media"
+      ]
+    }
+  },
+  "required": [
+    "kinlight",
+    "version",
+    "generated",
+    "family",
+    "data",
+    "counts"
+  ]
+}

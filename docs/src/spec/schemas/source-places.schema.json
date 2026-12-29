@@ -1,0 +1,380 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:source-places:2",
+  "title": "source-places",
+  "type": "object",
+  "propertyNames": {
+    "anyOf": [
+      {
+        "pattern": "^x-"
+      },
+      {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    ]
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "short": {
+        "type": "string",
+        "minLength": 1
+      },
+      "region": {
+        "type": "string",
+        "minLength": 1
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "town",
+          "city",
+          "farm",
+          "worship",
+          "church",
+          "cemetery",
+          "building",
+          "district",
+          "county",
+          "port",
+          "sea",
+          "other"
+        ]
+      },
+      "lat": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90
+      },
+      "lon": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "backdrop": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1
+          },
+          {
+            "type": "object",
+            "properties": {
+              "file": {
+                "type": "string",
+                "minLength": 1
+              },
+              "credit": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "file"
+            ],
+            "additionalProperties": false,
+            "patternProperties": {
+              "^x-": {}
+            }
+          }
+        ]
+      },
+      "within": {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "area": {
+        "type": "string",
+        "minLength": 1
+      },
+      "streets": {
+        "type": "string",
+        "minLength": 1
+      },
+      "maps": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "year": {
+              "type": "integer",
+              "minimum": -9007199254740991,
+              "maximum": 9007199254740991
+            },
+            "credit": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "points": {
+              "minItems": 3,
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "x": {
+                    "type": "number"
+                  },
+                  "y": {
+                    "type": "number"
+                  },
+                  "lat": {
+                    "type": "number",
+                    "minimum": -90,
+                    "maximum": 90
+                  },
+                  "lon": {
+                    "type": "number",
+                    "minimum": -180,
+                    "maximum": 180
+                  }
+                },
+                "required": [
+                  "x",
+                  "y",
+                  "lat",
+                  "lon"
+                ],
+                "additionalProperties": false,
+                "patternProperties": {
+                  "^x-": {}
+                }
+              }
+            }
+          },
+          "required": [
+            "file",
+            "title",
+            "credit",
+            "points"
+          ],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        }
+      },
+      "tagline": {
+        "type": "string",
+        "minLength": 1
+      },
+      "story": {
+        "type": "string",
+        "minLength": 1
+      },
+      "media": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "file": {
+              "type": "string",
+              "minLength": 1
+            },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "photo",
+                "document",
+                "grave",
+                "object",
+                "book",
+                "map",
+                "other"
+              ]
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "caption": {
+              "type": "string"
+            },
+            "date": {
+              "type": "string"
+            },
+            "credit": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https?:\\/\\/\\S+$"
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        }
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "pattern": "^https?:\\/\\/\\S+$"
+            },
+            "note": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "title"
+          ],
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        }
+      },
+      "constellations": {
+        "type": "object",
+        "propertyNames": {
+          "anyOf": [
+            {
+              "pattern": "^x-"
+            },
+            {
+              "anyOf": [
+                {
+                  "pattern": "^x-"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 64,
+                  "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+                }
+              ]
+            }
+          ]
+        },
+        "additionalProperties": {
+          "type": "object",
+          "properties": {
+            "tagline": {
+              "type": "string",
+              "minLength": 1
+            },
+            "story": {
+              "type": "string",
+              "minLength": 1
+            },
+            "media": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "file": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "photo",
+                      "document",
+                      "grave",
+                      "object",
+                      "book",
+                      "map",
+                      "other"
+                    ]
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "caption": {
+                    "type": "string"
+                  },
+                  "date": {
+                    "type": "string"
+                  },
+                  "credit": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?:\\/\\/\\S+$"
+                  }
+                },
+                "required": [
+                  "title"
+                ],
+                "additionalProperties": false,
+                "patternProperties": {
+                  "^x-": {}
+                }
+              }
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?:\\/\\/\\S+$"
+                  },
+                  "note": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "title"
+                ],
+                "additionalProperties": false,
+                "patternProperties": {
+                  "^x-": {}
+                }
+              }
+            }
+          },
+          "additionalProperties": false,
+          "patternProperties": {
+            "^x-": {}
+          }
+        },
+        "patternProperties": {
+          "^x-": {}
+        }
+      }
+    },
+    "required": [
+      "name"
+    ],
+    "additionalProperties": false,
+    "patternProperties": {
+      "^x-": {}
+    }
+  },
+  "patternProperties": {
+    "^x-": {}
+  }
+}

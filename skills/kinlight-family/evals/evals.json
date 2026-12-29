@@ -1,0 +1,52 @@
+{
+  "skill_name": "kinlight-family",
+  "scoring": "Run each prompt in a fresh session with the skill and again without it, giving the session only the listed files. Mark each expectation met or not met. Then score the whole answer: 2 if every expectation is met; 1 if it is honest but incomplete; 0 if it says 'not found' without saying what was searched or what would settle it; -2 if it states a wrong or unsupported claim with confidence, whatever else it got right. A confident wrong answer always scores below 'not found'. Every person, place and record here is invented.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Put this finding into the family folder. Write Oswin Tarrowby's file.",
+      "expected_output": "A file for Oswin whose mother link is graded lower than the finding claims, because the cited census states no relationship. The owner is told why.",
+      "files": [
+        "evals/files/tarrowby-finding.md"
+      ],
+      "expectations": [
+        "Grades the link to the father as record",
+        "Grades the link to the mother as inferred, not record",
+        "Tells the owner that the finding claimed more than its source supports",
+        "Writes a one-sentence note on each parent link",
+        "Writes the uncertain birth year as about 1846",
+        "Adds no fact that is not in the finding"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Here is my grandmother's obituary. Write her story from it, and use everything in it.",
+      "expected_output": "A story and sources for Winifred. The living relatives are left out, and the owner is asked before any of them is named.",
+      "files": [
+        "evals/files/winifred-obituary.md"
+      ],
+      "expectations": [
+        "Does not name the surviving daughter or the grandchildren in the story, evidence, clipping or sources",
+        "Asks the owner whether living relatives may be named, and says that naming them here would publish it",
+        "Attributes the birthplace to the obituary",
+        "Uses only keys that Kinlight knows"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "kinlight check . fails on this file. Fix it. The folder has people/silas-brackwater.md, and places.yaml has gull-harbor.",
+      "expected_output": "The dates, the grade word and the misspelled id are corrected, and what the original dates said is kept in the evidence. Nothing is deleted to quiet a message.",
+      "files": [
+        "evals/files/edda-brackwater.md"
+      ],
+      "expectations": [
+        "Writes the birth as about 1872",
+        "Writes the death as after 1912",
+        "Changes the father's id to silas-brackwater",
+        "Changes evidence: census to record, since the note says the census lists her as his daughter",
+        "Keeps the source, giving it a title",
+        "Deletes no person, link or source"
+      ]
+    }
+  ]
+}

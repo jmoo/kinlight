@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:kinlight:schema:source-tags:2",
+  "title": "source-tags",
+  "type": "object",
+  "propertyNames": {
+    "anyOf": [
+      {
+        "pattern": "^x-"
+      },
+      {
+        "type": "string",
+        "maxLength": 64,
+        "pattern": "^(?!x-)[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    ]
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "group": {
+        "type": "string",
+        "minLength": 1
+      },
+      "order": {
+        "type": "number"
+      }
+    },
+    "required": [
+      "label"
+    ],
+    "additionalProperties": false,
+    "patternProperties": {
+      "^x-": {}
+    }
+  },
+  "patternProperties": {
+    "^x-": {}
+  }
+}
