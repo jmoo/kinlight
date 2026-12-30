@@ -1,4 +1,4 @@
-# Writing your own tools
+# Your own tools
 
 This page is for developers who want to read or write Kinlight's formats from
 another program or language: validating a family folder, writing an importer,
@@ -31,7 +31,7 @@ files. A tool that validates with the schemas alone must also check:
   entries that agree, media inside the folder: everything under [What a compiler
   must check](../spec/source-format.md#what-a-compiler-must-check).
 
-### Validating a person file from Python
+### From Python
 
 A person file is YAML front matter followed by Markdown. Split on the first two
 `---` lines, parse the YAML, and validate the result against

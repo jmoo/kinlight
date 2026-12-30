@@ -1,24 +1,23 @@
-# Read a person's story
+# A person's story
 
 Choosing a star opens a panel about that person. This page explains what is in
-it, what a star's brightness means, and how to tell what is on record from what
-is told in the family.
+it, what a star's brightness means, and how to tell a record from a family
+story.
 
 ![Theodore Roosevelt's panel beside the sky: a drawn skyline, the words your uncle, his name, his other names, his dates and place, a line about him, a short bar saying his story has come down in detail, and the start of the story.](../images/person-panel.png)
 *The top of a person's panel.*
 
-## What the panel shows
+## In the panel
 
 From the top, as far as the family has something to show:
 
 - a picture of a place in their life, or a drawn skyline;
-- how they are related to the person chosen under
-  [View as](find.md#see-the-sky-as-someone);
+- how they are related to the person chosen under [View as](find.md#view-as);
 - their name, other names they went by, their dates and their place;
 - a sentence that sums up their life;
 - a line about how much of their story has come down;
-- their story. Underlined names in it are links: a person's goes to their star,
-  and a place's goes down to [the land](land.md);
+- their story. Underlined names are links. A person's name goes to their star.
+  A place's name goes down to [the land](land.md);
 - **Places**, the places in their life;
 - **Pictures and papers**. Choose a picture to see it full size;
 - **From the papers**, short quotations from newspapers and documents;
@@ -29,7 +28,7 @@ From the top, as far as the family has something to show:
 
 Links to other websites open in a new tab.
 
-## What brightness means
+## Brightness
 
 A star's brightness shows how much of a person's story has reached us. The panel
 says it in words, from "Only a name has reached us so far" to "This story has
@@ -41,11 +40,11 @@ Someone in the family may know more. If that is you, tell whoever keeps the sky.
 
 Living people are not on this scale. Their stars all shine alike.
 
-## On record, or told in the family
+## How we know
 
-Family history is part documents and part memory. Both are worth keeping, and the
-sky says which is which. **How we know** may hold a few words about the story,
-and a label for each parent:
+Family history is part documents and part memory. Both are worth keeping, and
+the sky says which is which. **How we know** may hold a few words about the
+story, and a label for each parent:
 
 | Label | What it means |
 | --- | --- |
@@ -63,7 +62,7 @@ No label means nobody has noted how the link is known.
 **Still looking for** lists records and pictures the family hopes to find. If you
 have one of them in a drawer, say so.
 
-## Names not found yet
+## Missing names
 
 A star called something like "Not yet named" holds a place for someone who
 existed but whose name is lost. The panel says so.
@@ -72,4 +71,4 @@ existed but whose name is lost. The panel says so.
 
 For a living person the panel says "With us now. This story is theirs to tell."
 Usually it shows no more than a name and where they belong in the family. See
-[Living people and your privacy](privacy.md).
+[Your privacy](privacy.md).

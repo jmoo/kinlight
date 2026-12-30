@@ -20,7 +20,7 @@ the family's files are left out of what is printed.
 | --- | --- |
 | Nix, once | `nix run github:jmoo/kinlight -- <command> …` |
 | Nix, in a shell | `nix shell github:jmoo/kinlight`, then `kinlight <command> …` |
-| A family repository's flake | `nix run . -- <command> …` (see [Keep your family's data](../guide/keeping.md#with-nix)) |
+| A family repository's flake | `nix run . -- <command> …` (see [Keep your data](../guide/keeping.md#with-nix)) |
 | A checkout, without Nix | `node packages/cli/dist/kinlight.js <command> …` after `npm run build` |
 
 `nix run github:jmoo/kinlight` with no command runs `kinlight serve --open` on
@@ -64,7 +64,7 @@ kinlight import <file.ged> <dir> [--title <text>]
 ```
 
 Creates `<dir>` as a new family folder from a GEDCOM file, version 5.5, 5.5.1 or
-7.0. [Coming from other software](../guide/other-software.md) has what comes
+7.0. [Other software](../guide/other-software.md) has what comes
 across and what does not.
 
 `<dir>` must not exist, or be empty, and must not be the folder you are in. It is
@@ -158,7 +158,7 @@ and these:
   certainly began after it;
 - a marriage or an engagement dated in the future, a death whose date is not
   certainly past, such as `after 1990`, and one dated certainly before the birth are [not taken to have
-  happened](../guide/other-software.md#when-the-file-says-that-something-happened).
+  happened](../guide/other-software.md#deaths-and-marriages).
 
 ```sh
 kinlight export marsh-family --out marsh.ged
@@ -265,7 +265,7 @@ out geom;
 ```
 
 A place's own close box is 6 km across for a town, city, port or county, or the place's
-[span](../guide/ground.md#how-close-the-map-comes) when that is smaller, as for a farm, church, cemetery or building,
+[span](../guide/ground.md#zoom-levels) when that is smaller, as for a farm, church, cemetery or building,
 grown to take in the place's `area` with a margin on each side of a fifth of its
 larger side. The *close* box fetched is the union of the place's own close box
 and the own close box of every place `within` it at any depth, each around its
@@ -387,7 +387,7 @@ kinlight site [dir] --out <dir> [--demo] [--docs <url>] [--repo <url>]
 Builds the family and writes a complete static site to `--out`: the viewer, the
 bundle in `bundle/`, and a [`kinlight.json`](../spec/bundle-format.md#where-a-viewer-looks)
 site configuration. Upload the output folder's contents to any static host, [in
-place of the last site](../guide/share-static.md#when-you-publish-again) and not
+place of the last site](../guide/share-static.md#publish-again) and not
 on top of it.
 
 | Option | Meaning |

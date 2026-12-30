@@ -1,15 +1,15 @@
 # Quick start
 
-By the end of this page you will have looked around the example sky, made a
-folder for your own family, and seen it drawn in your browser.
+Look around the example sky, then make a folder for your own family and see it
+in your browser.
 
 ## What you need
 
-Kinlight runs through [Nix](https://nixos.org/download/), a tool that fetches
-the exact programs Kinlight needs without installing them across your system. It
-is the supported way to run Kinlight, and the commands in this guide use it.
-Install Nix once, following the instructions on its site for your computer. The
-commands below use Nix's *flakes*; if your Nix reports that they are an
+You need [Nix](https://nixos.org/download/), the supported way to run Kinlight.
+It fetches the exact programs Kinlight needs without installing them across your
+system. Install it once, following the instructions on its site.
+
+The commands below use a part of Nix called *flakes*. If Nix says they are an
 experimental feature, add this line to `~/.config/nix/nix.conf` and open a new
 terminal:
 
@@ -17,42 +17,41 @@ terminal:
 experimental-features = nix-command flakes
 ```
 
-This works on Linux and on Macs with Apple silicon. On Windows, install Nix
-inside the [Windows Subsystem for
-Linux](https://learn.microsoft.com/windows/wsl/) and run the commands there. On
-an older Mac with an Intel processor, or if you would rather not use Nix, [build
-Kinlight from source](../reference/building.md#without-nix) with Node.js.
+| Your computer | What to do |
+| --- | --- |
+| Linux, or a Mac with Apple silicon | Use Nix as above. |
+| Windows | Install Nix inside the [Windows Subsystem for Linux](https://learn.microsoft.com/windows/wsl/) and run the commands there. |
+| An older Mac with an Intel processor, or any computer if you would rather not use Nix | [Build Kinlight from source](../reference/building.md#without-nix) with Node.js. |
 
-## Look at the example
+## See the example
 
 ```sh
 nix run github:jmoo/kinlight
 ```
 
-The first run takes a few minutes while Nix fetches and builds Kinlight; later
-runs start at once. Your browser opens on the Roosevelts, the example family:
-Theodore's branch and Franklin's, two presidents who were fifth cousins.
+The first run takes a few minutes to fetch and build Kinlight. Later runs start
+at once. Your browser opens on the example family, the Roosevelts: the branches
+of Theodore and Franklin, two presidents who were fifth cousins.
 
-Choose any star to read that person's story. [Look around the
-sky](../using/sky.md) shows the rest of what you can do there, and it is the page
-to send relatives who ask. Press Ctrl+C in the terminal when you are done.
+Choose any star to read that person's story. [The sky](../using/sky.md) shows what else you can do, and is the page to send
+relatives who ask. Press Ctrl+C in the terminal when you are done.
 
-## Make your own family
+## Your own family
 
-To keep the commands short, open a shell that has the `kinlight` command in it:
+Open a shell (a terminal session) that has the `kinlight` command in it:
 
 ```sh
 nix shell github:jmoo/kinlight
 ```
 
-Then, in that shell, choose where your family's folder will live and create it:
+In that shell, go to where you want your family's folder and create it:
 
 ```sh
 kinlight init my-family
 ```
 
 This makes a folder called `my-family` with the files every family needs and
-three placeholder people to show the shape of a person file. Now look at it:
+three placeholder people as examples. Now look at it:
 
 ```sh
 kinlight serve my-family --open
@@ -63,16 +62,15 @@ Your browser opens on a small sky of three stars.
 ![A night sky over a town skyline with three stars joined in a triangle by faint lines, titled The Example Family.](../images/first-sky.png)
 *The sky that `kinlight init` makes: two parents and their daughter.*
 
-Leave the command running.
-Open `my-family/people/` in any text editor, change a name, and save: the sky
-rebuilds and the page reloads by itself. If something you wrote is not
-understood, the terminal says which file and which line.
+Leave the command running. Open `my-family/people/` in any text editor, change a
+name and save. The sky rebuilds and the page reloads by itself. If Kinlight does
+not understand something you wrote, the terminal names the file and the line.
 
-Every command also works without `nix shell`, by putting
-`nix run github:jmoo/kinlight --` in front of it, for example
+To run a command without `nix shell`, put `nix run github:jmoo/kinlight --` in
+front of it. For example:
 `nix run github:jmoo/kinlight -- serve my-family --open`.
 
-## What is in the folder
+## The family folder
 
 ```text
 my-family/
@@ -83,7 +81,8 @@ my-family/
 └── media/            pictures and documents
 ```
 
-The next page, [Your first people](people.md), shows how to write a person file
-and connect people to their parents and partners. Before you put real names in
-the folder, read [Keep your family's data](keeping.md): it explains how to keep
-this folder private, backed up and in git.
+Before you put real names in the folder, read [Keep your data](keeping.md). It explains how to keep the folder private, backed up and in
+git.
+
+Next: [Your first people](people.md), on writing person files and connecting
+people to their parents and partners.

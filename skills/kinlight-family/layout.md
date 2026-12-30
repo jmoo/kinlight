@@ -12,8 +12,8 @@ before you write files:
 [Places and tags](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/places-and-tags.md),
 [The land](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/ground.md),
 [A place's story](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/place-stories.md) and
-[Living people and privacy](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md).
-[Keep your family's data](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/keeping.md)
+[Living people](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md).
+[Keep your data](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/keeping.md)
 covers the private repository, the flake that fixes Kinlight's version, the
 routine and backups. If you cannot open the links, the same pages are under
 `docs/src/guide/` in a Kinlight checkout.
@@ -70,7 +70,7 @@ a key in the tree names: a place's `story`, a `file` under `media`, a
 and the private note stay in `research/`.
 
 A living person's own file is held back by the family's `living` settings.
-[Choosing how much to show](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md#choosing-how-much-to-show)
+[Choose what shows](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md#choose-what-shows)
 lists what each of the four levels publishes: `name-only` (the default), `tree`,
 `tagline` and `full`. The default still publishes more than a bare name: their
 id, sex, parents, partners, family line and sibling order too. Someone whose file
@@ -229,7 +229,7 @@ can be known:
 
 Leave the word out if nobody has looked into the link. The word names the kind
 of source, not how sure anyone is. The `note` carries the rest.
-[How a parent is known](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/stories.md#how-a-parent-is-known)
+[Evidence for parents](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/stories.md#evidence-for-parents)
 is the full definition.
 
 A household in a census that gives no relationships, a shared surname or a
@@ -351,7 +351,7 @@ touched.
   every link to it, and links already sent to that person stop opening at them.
 - A person whose name is lost is a placeholder: `placeholder: true`, with a
   `name` that describes them. See
-  [People whose names are lost](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/stories.md#people-whose-names-are-lost).
+  [Unknown names](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/stories.md#unknown-names).
 - Places: the name, then the county, state or country when a bare name is
   ambiguous: `port-ellis`, `st-michaels-thornbury`.
 - Media: start with the person or place it belongs to, then what it is and
@@ -365,7 +365,7 @@ touched.
 Do not convert one by hand or with a script of your own. It refuses a folder with
 anything in it, so to add people to a family that exists, import into a separate
 folder and copy over the files the owner chooses.
-[Coming from other software](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/other-software.md)
+[Other software](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/other-software.md)
 says what comes across. Then:
 
 1. Read `research/import-report.md` in the new folder. It lists what was left

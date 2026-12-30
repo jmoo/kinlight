@@ -4,15 +4,16 @@
 
 # Using a sky
 
-- [Look around the sky](using/sky.md)
-- [Read a person's story](using/person.md)
-- [Find someone, and see how you are related](using/find.md)
-- [Move between families](using/constellations.md)
-- [Go down to the land](using/land.md)
-- [Streets, old maps and kinds of place](using/map-layers.md)
-- [Send someone a link](using/share.md)
+- [Start here](using/index.md)
+- [The sky](using/sky.md)
+- [A person's story](using/person.md)
+- [Find someone](using/find.md)
+- [Other families](using/constellations.md)
+- [The land](using/land.md)
+- [Streets and maps](using/map-layers.md)
+- [Share a link](using/share.md)
 - [On a phone](using/phone.md)
-- [Living people and your privacy](using/privacy.md)
+- [Your privacy](using/privacy.md)
 
 # Making a sky
 
@@ -24,20 +25,20 @@
 - [A place's story](guide/place-stories.md)
 - [The land](guide/ground.md)
 - [Old maps](guide/old-maps.md)
-- [More than one family](guide/constellations.md)
-- [Living people and privacy](guide/living.md)
+- [Several families](guide/constellations.md)
+- [Living people](guide/living.md)
 - [Check your work](guide/checking.md)
-- [Keep your family's data](guide/keeping.md)
+- [Keep your data](guide/keeping.md)
 - [Upgrade a folder](guide/upgrading.md)
 - [Research with Claude](guide/research-with-claude.md)
-- [Coming from other software](guide/other-software.md)
-- [Share it on the web](guide/share-static.md)
+- [Other software](guide/other-software.md)
+- [Share it publicly](guide/share-static.md)
 - [Share it privately](guide/share-private.md)
-- [A card to hand round](guide/print.md)
+- [Printed cards](guide/print.md)
 
 # Specification
 
-- [About the specification](spec/index.md)
+- [Overview](spec/index.md)
   - [Source format](spec/source-format.md)
   - [Bundle format](spec/bundle-format.md)
   - [JSON Schemas](spec/schemas.md)
@@ -47,7 +48,7 @@
 - [Commands](reference/commands.md)
 - [Architecture](reference/architecture.md)
 - [Building from source](reference/building.md)
-- [Writing your own tools](reference/own-tools.md)
+- [Your own tools](reference/own-tools.md)
 - [Design notes](reference/design.md)
 
 ---
