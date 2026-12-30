@@ -2,7 +2,7 @@
   import type { PlaceKind } from '@kinlight/schema';
   import { onMount, tick, untrack } from 'svelte';
   import { type Here, nextStep, readSpot, resolve, type Spot, STEPS, type Step, type World, Recorder, writeSpot } from '../core/address.js';
-  import { aim, closeOnGround, escapeFrom, type GroundChoice, groundPanel, pickPlace } from '../core/choosing.js';
+  import { afterGroup, aim, closeOnGround, escapeFrom, type GroundChoice, groundPanel, pickPlace } from '../core/choosing.js';
   import { eraOf, lifespan } from '../core/dates.js';
   import { findFilter } from '../core/filters.js';
   import type { Ground } from '../core/ground.js';
@@ -842,6 +842,7 @@
         active={filter}
         onfilter={(key) => {
           filterKey = key;
+          if (selected && !afterGroup(key, selected)) choose(null);
           if (compact && key) drawer = false;
           const picked = findFilter(filters, key);
           if (picked && !flying) sky?.frameStars(indices(picked.ids));
