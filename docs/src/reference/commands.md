@@ -394,7 +394,7 @@ on top of it.
 | --- | --- |
 | `--out`, `-o` | Required. The folder to write. |
 | `--demo` | Marks the site as Kinlight's public example: the viewer introduces Kinlight itself alongside the family. |
-| `--docs` | A link to the documentation, shown with that introduction. Default `https://jmoo.github.io/kinlight/docs/` with `--demo`, and none without it. Like `--repo`, an `http` or `https` address that a browser can open. |
+| `--docs` | A link to the documentation, shown with that introduction. Default `https://kinlight.johndm.dev/docs/` with `--demo`, and none without it. Like `--repo`, an `http` or `https` address that a browser can open. |
 | `--repo` | The source code the site links to, from "Made with Kinlight" and from that introduction. Default `https://github.com/jmoo/kinlight`. If you publish a changed viewer, give the address of your version. |
 | `--viewer` | A folder holding another build of the viewer, in place of the built-in one. |
 | `--force` | Replace `--out` even if it holds files that are not a site. |
@@ -402,7 +402,7 @@ on top of it.
 ```sh
 kinlight site marsh-family --out _site
 kinlight site examples/roosevelt --out _site --demo \
-  --docs https://jmoo.github.io/kinlight/docs/ --repo https://github.com/jmoo/kinlight
+  --docs https://kinlight.johndm.dev/docs/ --repo https://github.com/jmoo/kinlight
 ```
 
 ## `kinlight print`

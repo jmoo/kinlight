@@ -9,7 +9,7 @@ tell its own story with its own pictures and papers.
 
 ![A short tour of the Roosevelts' sky: a star is chosen and its story opens beside the sky, a search finds Franklin D. Roosevelt, the stars fall to a map of the family's places, one place and then the path of his life are shown, today's streets are switched on, and the view rises back to the sky.](docs/src/images/tour.gif)
 
-[Using a sky](docs/src/using/sky.md) · [Making a sky](docs/src/guide/quick-start.md) · [Example sky](https://jmoo.github.io/kinlight/) · [Specification](docs/src/spec/index.md)
+[Using a sky](docs/src/using/sky.md) · [Making a sky](docs/src/guide/quick-start.md) · [Example sky](https://kinlight.johndm.dev/) · [Specification](docs/src/spec/index.md)
 
 - **A sky to look round.** Stars gather by family, and a faint one says little
   has survived of that life. Drag, zoom, [search](docs/src/using/find.md), and

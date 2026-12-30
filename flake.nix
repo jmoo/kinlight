@@ -6,7 +6,7 @@
   outputs =
     { nixpkgs, self }:
     let
-      docsUrl = "https://jmoo.github.io/kinlight/docs/";
+      docsUrl = "https://kinlight.johndm.dev/docs/";
       eachSystem =
         f:
         nixpkgs.lib.genAttrs [
