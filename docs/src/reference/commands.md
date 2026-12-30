@@ -64,7 +64,7 @@ kinlight import <file.ged> <dir> [--title <text>]
 ```
 
 Creates `<dir>` as a new family folder from a GEDCOM file, version 5.5, 5.5.1 or
-7.0. [Other software](../guide/other-software.md) has what comes
+7.0. [Import a tree](../guide/other-software.md) has what comes
 across and what does not.
 
 `<dir>` must not exist, or be empty, and must not be the folder you are in. It is

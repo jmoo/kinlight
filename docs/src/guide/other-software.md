@@ -1,4 +1,4 @@
-# Other software
+# Import a tree
 
 You can bring in a tree you have kept in another family tree program or website.
 Nearly all of them can export a GEDCOM file, whose name ends in `.ged`.
@@ -7,8 +7,7 @@ you keep the family in Kinlight's own files. The [design
 notes](../reference/design.md#why-not-gedcom) say why Kinlight
 has a format of its own.
 
-To go the other way, see [Taking it to another
-program](keeping.md#export-to-gedcom).
+To go the other way, see [Export to GEDCOM](keeping.md#export-to-gedcom).
 
 ## Import a file
 
@@ -55,7 +54,7 @@ children, as a `FAM` record.
 | `BIRT`, `DEAT` | `born` and `died`. See the date table below. A death that your file says happened, with no date to write, is `living: false`. See [when a death or a marriage is taken as said](#deaths-and-marriages). |
 | `PLAC` | A place in [places.yaml](places-and-tags.md). Its spot on the map comes with it only from an event of someone the file says has died, or of a couple who both have. One that says only `Unknown`, `Private` or the like is not made a place. A birthplace becomes the person's `place`. It and the places of other events go in `places`, with a note such as `Residence, about 1910` or `Occupation: Blacksmith, 1900`. The place of a marriage or divorce goes in the `places` of both partners, but only when the file says that [both have died](#what-stays-behind). |
 | `FAMC` | The family the person was a child in. Its `HUSB` becomes `father` and its `WIFE` becomes `mother`. |
-| `FAMC` with `PEDI adopted`, `ADOP` | `raised_by` with `kind: adoptive`, and the date of the adoption as `from` when the file says that those who adopted have died. If the file says that only one of a couple adopted a child of their family, the other is the parent. If your family counts them as the parents, move them to `father` and `mother`; see [People who raised someone](people.md#raised-by). |
+| `FAMC` with `PEDI adopted`, `ADOP` | `raised_by` with `kind: adoptive`, and the date of the adoption as `from` when the file says that those who adopted have died. If the file says that only one of a couple adopted a child of their family, the other is the parent. If your family counts them as the parents, move them to `father` and `mother`; see [Raised by](people.md#raised-by). |
 | `FAMC` with `PEDI foster` | `raised_by` with `kind: foster`. GEDCOM uses the same word for guardians. |
 | `FAMC` with `STAT disproven` | Nothing, whatever else the file says of the same family. A link that is `challenged` is written, and the report names it. |
 | `_FREL`, `_MREL` under a `CHIL` | What the child was to the father and to the mother, as some programs write it. `Step`, `Adopted`, `Foster` and `Guardian` put that parent in `raised_by`, with that `kind`. A word import does not know is in the report, and the parent is written. |

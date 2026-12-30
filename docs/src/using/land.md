@@ -39,14 +39,14 @@ Places that lie the same way may share one name, such as "Hong Kong and 6 more".
 
 ## On the map
 
-- **Points and marks.** Each place is a point, larger where more lives touch it.
-  As you come closer, the point becomes a small picture of what is there: a
+- **Points and marks.** Each place is a dot. A larger dot means the place was part of more lives.
+  As you come closer, the dot becomes a small picture of what is there: a
   steeple for a church, a headstone for a cemetery, a barn for a farm.
 - **Places inside places.** From far out, a town stands for the farms and
   churches in it. A small frame says there is more inside. Come closer and they
   appear.
-- **Land.** Some farms and estates are drawn as a shape. A firm outline shows
-  land whose bounds are known. A dotted outline means the land lay somewhere
+- **Land.** Some farms and estates are drawn as a shape. A solid outline shows
+  land whose edges are known. A dotted outline means the land lay somewhere
   inside it.
 
 The coastline is drawn for looking at whole countries, so it is rough close up.
@@ -68,10 +68,10 @@ It also lists the people whose lives touch it:
 | List | Who is in it |
 | --- | --- |
 | **Their place** | People it is the main place for |
-| **Among their places** | People who have it as one of several |
+| **Among their places** | People who have it, but not as their main place |
 | **Lives inside it** | People tied to somewhere within it |
 
-Some names carry a short note, such as "Buried here." A small page after a
+Some names carry a short note, such as "Buried here." A small page symbol after a
 place's name in a list means that place has a story or pictures of its own.
 
 ![A map of the Hudson River at Hyde Park with today's roads, and Springwood marked in gold. Its panel, on the right, has a drawn picture of a farm, the place's name, a line about it, its story and the start of the list of lives that touch it.](../images/place-panel.png)
@@ -92,7 +92,7 @@ joins the places in their life, and places that are not on it dim.
   down to it. A place marked "known by name only" is one nobody has put on the
   map.
 - **Every path** draws all the paths at once, faintly, and more strongly where
-  many lives share a stretch.
+  many paths run together.
 
 ![A map of the eastern United States with a dotted line joining Campobello Island, Albany, Hyde Park, Washington and Warm Springs. Other places are dim. Franklin D. Roosevelt's panel is open on the right.](../images/person-path.png)
 *The path of Franklin D. Roosevelt's life.*

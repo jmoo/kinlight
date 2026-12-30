@@ -365,7 +365,7 @@ touched.
 Do not convert one by hand or with a script of your own. It refuses a folder with
 anything in it, so to add people to a family that exists, import into a separate
 folder and copy over the files the owner chooses.
-[Other software](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/other-software.md)
+[Import a tree](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/other-software.md)
 says what comes across. Then:
 
 1. Read `research/import-report.md` in the new folder. It lists what was left

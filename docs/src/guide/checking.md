@@ -40,7 +40,7 @@ fuller than in this table.
 | A file is nested too deeply to read | Lists or keys are written inside one another hundreds of times. This is nearly always a slip, or a file made by a program. Take some of them out. |
 | A key is not known | The key is misspelled, such as `brn:` for `born:`, or in the wrong place. Check it against [Your first people](people.md) or the [source format](../spec/source-format.md). If it is a note of your own, begin it with `x-`. |
 | A required key is missing | Every person needs `name`, every place `name`, every tag `label`, every source and media entry `title`, every clipping `source` and `quote`. |
-| A date is not a date | Write `1886`, `1886-04` or `1886-04-27`, with `about`, `before` or `after` in front if needed, or a range such as `1865..1870`. Leave one space after the word and none around the date. A year has four digits. One before 1000 starts with a zero and, alone, goes in quotes, as in `"0850"`. The day must be one that existed, and a range must not end before it starts. See [Dates you are not sure of](people.md#dates). |
+| A date is not a date | Write `1886`, `1886-04` or `1886-04-27`, with `about`, `before` or `after` in front if needed, or a range such as `1865..1870`. Leave one space after the word and none around the date. A year has four digits. One before 1000 starts with a zero and, alone, goes in quotes, as in `"0850"`. The day must be one that existed, and a range must not end before it starts. See [Dates](people.md#dates). |
 | An id is not valid | Ids are lowercase letters and digits joined by single hyphens, at most 64 characters, and do not begin with `x-`. Rename the file, or fix the reference, so it reads like `ellen-marsh`. |
 | A link is not a web address | A `url`, or the address of a link in a story, must start with `http://` or `https://`. |
 | No browser can open an address | A `url`, or the address of a link in a story, has a mistake in it, such as a space or a `\` in the site's name, or a number after the site's name that is too large. A `url` also cannot hold `<`, `>` or `"`. Copy the address again from the browser. |
@@ -59,25 +59,25 @@ fuller than in this table.
 | The same person is listed twice in `raised_by` | Keep one entry for them. If the care changed, say so in its `note` or in the story. |
 | The same place is listed twice in `places` | Keep one entry for it, with one note. |
 | The same person is listed twice in `start` | Keep one entry. Stories are offered in the order listed. |
-| A `places` entry is written wrongly | Each entry is a place id, such as `- port-ellis`, or `id:` with a place id and an optional `note:`. See [Places in their life](people.md#places). |
+| A `places` entry is written wrongly | Each entry is a place id, such as `- port-ellis`, or `id:` with a place id and an optional `note:`. See [Places](people.md#places). |
 | A place's note is empty, too long or more than one line | A `note` in `places` is a single line of at most 200 characters. Shorten it and tell the rest in the story, or remove an empty `note:`. |
 | Two partner entries disagree | Both people list the tie, with a different `kind`, ending or years. Make them match, or keep the entry in one file only. |
 | A tie could be either of two | One person's file lists several ties with the same partner, and the partner's entry could match more than one of them, by its dates and other details. Give that entry the `from` of the one it means. |
 | The same partner is listed twice | If the couple were together more than once, give each entry its own `from`. If not, keep one. |
 | `constellations` lists only one | A sky with [constellations](constellations.md) needs at least two. With one family, remove `constellations` and put its settings back at the top level. |
-| `anchor`, `home` or `start` beside `constellations` | With constellations, these settings belong inside each one. Move them. See [Moving from one tree to two](constellations.md#split-one-tree). |
+| `anchor`, `home` or `start` beside `constellations` | With constellations, these settings belong inside each one. Move them. See [Split one tree](constellations.md#split-one-tree). |
 | Two constellations share an anchor | Choose another person for one of them. |
 | A constellation's `start` names someone from another | Everyone in a constellation's `start` must belong to it. Take the person out of it, or move them to the right `start`. You can seat them there with `constellation:` in their file instead, but that is published, and can give away a marriage that is [left out](constellations.md#who-belongs-where). |
 | Someone is in the `start` of two constellations | Everyone belongs to one constellation. Take them out of one `start`. |
 | Two constellations have the same `id` | Give each its own. |
 | `lat` without `lon`, or the other way round | A spot on the map needs both. Add the missing one, or remove the other. |
 | `lat` or `lon` is out of range | `lat` runs from -90 to 90 and `lon` from -180 to 180. The two may be swapped. |
-| A place's `constellations` names one that does not exist | Use the `id` of a constellation in `kinlight.yaml`. See [When two families share a place](place-stories.md#shared-places). |
+| A place's `constellations` names one that does not exist | Use the `id` of a constellation in `kinlight.yaml`. See [Shared places](place-stories.md#shared-places). |
 | A picture, area or story file is missing | A `file`, `backdrop`, `area` or a place's `story` names a file that is not there. Check the path and its capital letters, and that the file is inside the family folder. |
 | A picture could not be read | What the file holds is not a JPEG, PNG, WebP, GIF, AVIF or TIFF picture, whatever its name says. Photographs straight from an iPhone are often HEIC. Open it in a picture editor and save it again as a JPEG or PNG. |
 | A place's story file is the wrong kind | A place's `story` must name a Markdown file ending in `.md`, outside the `people/` folder, with no `---` keys at the top. Put the place's `media` and `sources` in `places.yaml`. See [A place's story](place-stories.md). |
 | A place's story links to itself | Write the place's own name as plain text. |
-| An area file cannot be read | The file named by `area` is not valid JSON, holds something other than shapes, such as a single point or a line, or has a setting written wrongly, such as `"approximate": "true"` in quotation marks. Save the outline from the map tool again as GeoJSON, drawn as a polygon, or correct the setting. See [The land of a place](ground.md#a-places-land). |
+| An area file cannot be read | The file named by `area` is not valid JSON, holds something other than shapes, such as a single point or a line, or has a setting written wrongly, such as `"approximate": "true"` in quotation marks. Save the outline from the map tool again as GeoJSON, drawn as a polygon, or correct the setting. See [A place's land](ground.md#a-places-land). |
 | A streets file is missing | A place's `streets` names a file that is not there. Run [`kinlight streets`](ground.md#todays-streets) to fetch it, or remove `streets` from the place. If the file is there, check the path and its capital letters, and that it is inside the family folder. |
 | A streets file cannot be read | The file named by `streets` is not valid JSON, or does not hold street lines with a `kind` and a `credit`. If `kinlight streets` wrote it, delete it and run `kinlight streets` to fetch it again. If it is a file of another kind, give the streets a file of their own. |
 | A place with streets is not on the map | A place has `streets` but neither `lat` and `lon` nor an `area`, so Kinlight cannot tell where its streets are. Add them, or remove `streets`. |
@@ -107,10 +107,10 @@ fuller than in this table.
 | A person is not connected to anyone | They have no parents, children, partners or carers in the tree, and raised nobody, so they are alone in the sky. Connect them, or leave them if that is all the record says. |
 | Marked living, but born more than 110 years ago | The number is the family's `presumed_dead_after`, if you have set it. Check whether they have died, and add `died`. If the date is unknown, use one such as `after 1990`. |
 | People are held back as if living | Nothing in their files says whether they are living, so only what the [living settings](living.md) allow is published. For anyone who has died, add `living: false`, or a `died` date, even a vague one such as `before 1950`. For anyone alive, add `living: true`. |
-| An old map's points disagree | Once the map is fitted, a point lands farther from its own `lat` and `lon` than a hundredth of the map's longer side, and by more than 10 meters. Check the point named. See [What the check tells you](old-maps.md#check-the-fit). |
+| An old map's points disagree | Once the map is fitted, a point lands farther from its own `lat` and `lon` than a hundredth of the map's longer side, and by more than 10 meters. Check the point named. See [Check the fit](old-maps.md#check-the-fit). |
 | An old map is stretched | The points make the map more than twice as long one way as the other. A point is probably misread. |
 | An old map is far from its place | The map lies more than 50 km from its place, usually because a longitude has lost its minus sign. |
-| A place's story names someone not shown in full | A place's story is published whatever the [living settings](living.md), so what it says about the person it links to or names in full is shown to everyone. Take them out of the story, or add `publish: full` to their file if they have agreed. See [The living in a place's story](place-stories.md#living-people). |
+| A place's story names someone not shown in full | A place's story is published whatever the [living settings](living.md), so what it says about the person it links to or names in full is shown to everyone. Take them out of the story, or add `publish: full` to their file if they have agreed. See [Living people](place-stories.md#living-people). |
 | A place has `constellations` in a sky with none | There is only one family, so nobody sees what is under `constellations`. Move it to the place itself. |
 | A file is not read | A `.yaml` file beside `kinlight.yaml`, or something in `people/` that is not a `.md` file, is probably misnamed or in the wrong folder. Rename it, or move it. |
 

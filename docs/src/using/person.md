@@ -9,7 +9,7 @@ story.
 
 ## In the panel
 
-From the top, as far as the family has something to show:
+The panel may show these things, in this order:
 
 - a picture of a place in their life, or a drawn skyline;
 - how they are related to the person chosen under [View as](find.md#view-as);
@@ -38,7 +38,7 @@ It says nothing about how good, important or loved anyone was. A grandmother who
 left no letters shines faintly only because little was written down about her.
 Someone in the family may know more. If that is you, tell whoever keeps the sky.
 
-Living people are not on this scale. Their stars all shine alike.
+Living people's stars all shine alike, however much is written about them.
 
 ## How we know
 
@@ -48,11 +48,11 @@ story, and a label for each parent:
 
 | Label | What it means |
 | --- | --- |
-| **on record** | An original record states it: a register, census, manifest or gravestone. |
-| **published** | A published history or obituary states it. |
-| **inferred** | No record states it outright. It is reasoned from records. |
-| **family trees only** | Only trees other families have compiled state it. It is a lead to follow, not yet a record. |
-| **told in the family** | It was handed down in the family. No record has been found yet to set beside it. |
+| **on record** | An original record states it: a church or town register, a census, a ship's passenger list or a gravestone. |
+| **published** | A printed history or an obituary (a death notice) states it. |
+| **inferred** | No record states it outright. Other records point to it. |
+| **family trees only** | Only other families' trees state it. It is a clue to check, not yet a record. |
+| **told in the family** | It was handed down in the family. No record has been found yet to check it against. |
 
 No label means nobody has noted how the link is known.
 

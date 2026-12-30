@@ -42,7 +42,7 @@ Where the old file did not say, it leaves the matter open and lists it:
   write `living: false` in their file, or a `died` date, even a vague one such as
   `before 1950`. If every living person in your folder is already marked, you can
   write `unmarked: not-living` under `living` in `kinlight.yaml` instead. See
-  [When you have not said](living.md#unmarked-people).
+  [Unmarked people](living.md#unmarked-people).
 - **Ties marked `former`.** They are now marriages with `ended: unknown`. If you
   know how one ended, write `divorce`, `annulment`, `separation` or `death`. If it
   was never a marriage, correct the `kind`.
@@ -64,8 +64,7 @@ Where the old file did not say, it leaves the matter open and lists it:
        give away the marriage that is left out.
 - **People who had `consent: false`.** It never had any effect, and it is removed.
   If one of them wants to be held back, write `publish: name-only` in their file.
-  It holds whatever the rest of the family is shown as. See [One person's own
-  choice](living.md#one-persons-choice).
+  It holds whatever the rest of the family is shown as. See [One person's choice](living.md#one-persons-choice).
 - **Anything it could not convert**, such as a day that never existed or an id
   that is now too long. Each is named with its file, and its line if it has one.
   `kinlight check` finds whatever else the new format does not allow.

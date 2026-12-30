@@ -31,7 +31,7 @@
 - [Keep your data](guide/keeping.md)
 - [Upgrade a folder](guide/upgrading.md)
 - [Research with Claude](guide/research-with-claude.md)
-- [Other software](guide/other-software.md)
+- [Import a tree](guide/other-software.md)
 - [Share it publicly](guide/share-static.md)
 - [Share it privately](guide/share-private.md)
 - [Printed cards](guide/print.md)

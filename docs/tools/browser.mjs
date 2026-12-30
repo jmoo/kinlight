@@ -301,6 +301,11 @@ export class Page {
     await this.#send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: -10, y: -10 });
   }
 
+  /** Rests the pointer on a point of the window. */
+  async hover(x, y) {
+    await this.#send('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y });
+  }
+
   /** Chooses the option of a select whose text starts with `option`. */
   async choose(selector, option) {
     await this.see(selector);

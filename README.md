@@ -142,7 +142,7 @@ Your family's folder is yours: its people, stories and pictures are not part of
 Kinlight and the license asks nothing of them. If you change Kinlight itself and
 put the changed version in front of other people, on the web included, the
 license asks you to share your changes with them under the same terms.
-[What the license asks of you](docs/src/guide/share-static.md#the-license)
+[The license](docs/src/guide/share-static.md#the-license)
 says what that means for a site you publish.
 
 Some things Kinlight ships are other people's work under their own terms: the

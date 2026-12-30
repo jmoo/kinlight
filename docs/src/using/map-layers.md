@@ -10,13 +10,13 @@ The switches are on the map beside **Every path**. On a phone they are under
 ## Streets
 
 **Streets** draws today's roads and rivers around the family's places, so you
-can see where an old farm lies against roads you know. It starts on. Come closer
+can see where an old farm was among roads you know. It starts on. Come closer
 to see smaller streets, and closer still to read their names.
 
 ## Old maps
 
-**Old maps** lays scanned maps, such as a county survey or a town plan, under
-the family's places. It starts off. Turn it on, and:
+**Old maps** puts copies of old paper maps, such as a county survey or a town
+plan, under the family's places. It starts off. Turn it on, and:
 
 - from far out, each old map is an outline with its title. Choose the title to
   fly to it;
@@ -26,7 +26,7 @@ the family's places. It starts off. Turn it on, and:
 - where two maps overlap, **On top** chooses which one you see.
 
 A place's panel may list **Old maps of this place**. Choosing one turns old maps
-on and flies to it. The map's title, year and credit show in a corner.
+on and flies to it. The map's title, its year and where it came from show in a corner.
 
 ![A scanned survey map lying at a slight angle on the dark land, under the places of the town of Gullhaven. At the top are Old maps, switched on, the Strength slider and the On top list.](../images/old-map.png)
 *An old map under the family's places, with Strength and On top beside the switch.*

@@ -1,7 +1,7 @@
 # Share a link
 
 This page shows how to send a relative straight to a person or a place, and how
-to retrace your steps.
+to go back to what you saw before.
 
 ## Copy the address
 
@@ -24,9 +24,9 @@ land, the link opens it too.
 The link does not carry your [View as](find.md#view-as) choice, the layout, or
 which [streets and maps](map-layers.md) you had turned on.
 
-## Who can open
+## Who sees it
 
-A link opens nothing that its reader could not open already.
+A link does not let anyone in who could not get in already.
 
 - **If the sky asks you to sign in**, it will ask them too. They must be on the
   family's list.
@@ -36,5 +36,5 @@ A link opens nothing that its reader could not open already.
 ## Back and Forward
 
 Your browser's Back and Forward buttons step through the people and places you
-have visited, and between the sky and the land, one step at a time. If you
+have visited, one at a time. They also step between the sky and the land. If you
 followed a link in a story and want to return to it, go Back.

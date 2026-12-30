@@ -35,8 +35,8 @@ June still lives in the Vale…
 
 ## Choose what shows
 
-The `living` settings in `kinlight.yaml` apply to every living person. If you write
-nothing, you have these:
+The `living` settings in `kinlight.yaml` apply to every living person. The defaults
+are:
 
 ```yaml
 living:

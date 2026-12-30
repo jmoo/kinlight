@@ -132,8 +132,7 @@ The skills tell Claude to ask you each time before it:
 
 Kinlight holds back a living person's own file. It does not hold back what another
 person's story, a caption, a clipping or a place's story says about them. Before
-you share, follow [Checking before you
-share](living.md#check-before-sharing).
+you share, follow [Check before sharing](living.md#check-before-sharing).
 
 ## What to expect
 

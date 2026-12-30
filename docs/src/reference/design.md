@@ -14,7 +14,7 @@ family looks at together, not a research tool; the research tools already exist.
 
 ## No center
 
-**Nobody is the center.** Most tree software is drawn from one person outward, which makes everyone else
+Most tree software is drawn from one person outward, which makes everyone else
 "my aunt" or "my great-grandfather". A family shared among many households has
 no single viewer. The sky has no center and no "you are here". `anchor` chooses
 the household the layout hangs from so that the arrangement is stable, but
@@ -38,9 +38,9 @@ whoever can open a sky can open all of it, so there is no separate access per
 constellation, and families who must not see each other need two folders and two
 sites.
 
-## Care
+## Separate care links
 
-**Care is its own link.** Who raised a person is recorded in `raised_by`, not as another kind of parent.
+Who raised a person is recorded in `raised_by`, not as another kind of parent.
 `father` and `mother` stay the line of descent, which ancestry, kinship and the
 layout depend on, and a guardian or foster parent never becomes an ancestor by
 accident. A separate link lets the viewer draw it and name it for what it was,

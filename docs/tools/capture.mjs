@@ -113,6 +113,9 @@ const PICTURES = [
       drag(300, 450, 230, 90),
     ],
   },
+  { name: 'threads', sky: 'roosevelt', size: DESKTOP, steps: [enter, (p) => p.click('.filters .chip', 'Presidents')], crop: part(0, 0, 900, 660) },
+  { name: 'view-as-setting', sky: 'roosevelt', size: DESKTOP, steps: [enter, (p) => p.hover(1045, 177)], crop: part(560, 0, 720, 380) },
+  { name: 'names-and-colors', sky: 'roosevelt', size: DESKTOP, steps: [enter, (p) => p.click('.options button', 'Color')], crop: part(400, 0, 880, 620) },
   { name: 'land', sky: 'roosevelt', size: DESKTOP, steps: [enter, (p) => p.click('.down button'), (p) => p.see('.options button', 'Every path')] },
   {
     name: 'land-nesting',

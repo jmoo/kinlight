@@ -39,7 +39,8 @@ see who it is.
 ## Choose a star
 
 Choosing a star opens that person's [story](person.md) in a panel. Their
-ancestors, descendants and partners stay bright. Everyone else dims, so you can
+ancestors (parents, grandparents and further back), their descendants (children,
+grandchildren and so on) and their partners stay bright. Everyone else dims, so you can
 see where they belong.
 
 - The panel's **×** closes it. The person stays chosen and the view stays where
@@ -47,7 +48,7 @@ see where they belong.
 - Choose their star again to reopen the panel.
 - Click or tap the empty sky to let them go.
 
-On a computer, the search field and the settings step aside while a story is
+On a computer, the search field and the settings are hidden while a story is
 open. They come back when you close it.
 
 ## Three layouts
@@ -56,7 +57,7 @@ Buttons above the sky, or below it on a phone, arrange the same people in three
 ways:
 
 - **Dome** puts the nearest generations overhead and the oldest at the edge.
-- **Planisphere** goes by years: the oldest at the rim, the newest at the
+- **Planisphere** goes by years: the oldest at the edge, the newest at the
   center. On a phone the button says **Plan**.
 - **Tree** is a family tree: a row for each generation, the oldest at the top.
 
@@ -68,9 +69,12 @@ ways:
 - **Names** has three settings. **auto** names the brightest stars first, and
   more as you zoom in. The others are **all** and **none**.
 - **Color** has two. With **story**, a star's color goes with its brightness.
-  With **lineage**, each branch of ancestors has a color of its own.
+  With **lineage**, each branch of the family has its own color.
 - **Legend** explains the stars and the lines. On a computer it is at the bottom
   right while no story is open. Choose it to open it, and again to fold it away.
+
+![The sky with Color set to lineage. The buttons at the top right say View as, Names auto and Color lineage. Some stars are gold, some are pink, one is purple and many are white.](../images/names-and-colors.png)
+*Names and Color at the top right. With Color set to lineage, each branch has its own color.*
 
 ## The lines
 

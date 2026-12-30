@@ -12,7 +12,7 @@ labels that let readers filter the sky. Two other pages say more about places:
 
 Places live in `places.yaml`. Each entry starts with the place's id, which
 people's files use in `place:` and stories use in
-[links](stories.md#links).
+[links to people and places](stories.md#links).
 
 ```yaml
 thornbury-farm:
@@ -36,19 +36,19 @@ port-ellis:
 | Key | What it holds |
 | --- | --- |
 | `name` | Required. The name as readers should see it. |
-| `short` | A shorter name for the place's label on the map. See [Shorter names on the map](ground.md#shorter-names). |
+| `short` | A shorter name for the place's label on the map. See [Shorter names](ground.md#shorter-names). |
 | `region` | A wider area. Places in the same region are offered together as one filter. |
 | `kind` | What sort of place it is. See [Kinds of place](#kinds-of-place). Chooses the skyline drawn when the place has no backdrop and no photograph of its own, the place's mark on the map, and how close the map comes. |
 | `lat`, `lon` | Where it is, in decimal degrees: latitude north, longitude east, negative for south and west. Write both or neither. |
 | `within` | The id of the place this one lies inside, such as the town a house is in. See [Places inside places](ground.md#places-inside-places). |
-| `area` | A file holding the outline of the place's land. See [The land of a place](ground.md#a-places-land). |
+| `area` | A file holding the outline of the place's land. See [A place's land](ground.md#a-places-land). |
 | `streets` | A file holding today's streets and rivers around the place. See [Today's streets](ground.md#todays-streets). |
 | `maps` | Scanned old maps of the place, drawn on the land. See [Old maps](old-maps.md). |
 | `backdrop` | A picture of the place, shown behind the sky: its `file`, from your `media/` folder, and a `credit` saying who made it. With nothing to credit, the path alone will do. |
 | `tagline` | One sentence about the place, shown under its name. |
 | `story` | A Markdown file telling the place's story. See [A place's story](place-stories.md). |
 | `media`, `sources` | The place's pictures, documents and sources, written as a person's are. With no `backdrop`, the first photograph heads the place's panel. |
-| `constellations` | What one family alone should read about the place, in a sky with several. See [When two families share a place](place-stories.md#shared-places). |
+| `constellations` | What one family alone should read about the place, in a sky with several. See [Shared places](place-stories.md#shared-places). |
 
 Like any other picture, a backdrop is resized and stripped of hidden information
 before it is shared. The [credits and copyright](media.md#credits-and-copyright)

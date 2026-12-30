@@ -3,7 +3,7 @@
 You can turn your family into a website for any web host, publish it with GitHub
 Pages, or show it at a family gathering with no internet connection.
 
-> **A static site is public.** (Static means plain files, with no sign-in.) Anyone
+> **A static site is public.** (Static means the site is plain files, with no program behind it.) Anyone
 > who has its address can see it, and addresses get forwarded, bookmarked and
 > found. Before you publish, read [Living people](living.md) and check
 > what the site contains. If only your family should see it, [share it

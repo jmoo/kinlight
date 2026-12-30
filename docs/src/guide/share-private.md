@@ -290,8 +290,7 @@ each, and up to 20,000 of them on the free plan. Pictures in a built sky are far
 smaller than that.
 
 After you take something out of the sky, make sure that the host no longer has the
-earlier files. [When you publish
-again](share-static.md#publish-again) says how to test it. Sign in before
+earlier files. [Publish again](share-static.md#publish-again) says how to test it. Sign in before
 you try the old address. Files left behind are still behind the sign-in, but
 everyone on your list could open them.
 

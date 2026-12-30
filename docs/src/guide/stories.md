@@ -34,8 +34,7 @@ He joined the *Home Guard* in 1940 and the regular army in 1942, which
 ```
 
 Within a paragraph you can use `*emphasis*`, `**strong**`, links to web
-addresses, written `[text](https://…)`, and [links to people and
-places](#links). Other formatting, such as headings, lists or pictures, is shown
+addresses, written `[text](https://…)`, and [links to people and places](#links). Other formatting, such as headings, lists or pictures, is shown
 as plain text. HTML is not allowed.
 
 ## Links
@@ -212,7 +211,7 @@ whole life well recorded). Kinlight adds up what you have written:
 | 8 or more | 4 |
 
 Light measures how much of a person's story has survived, never the person.
-[What brightness means](../using/person.md#brightness) tells visitors
+[Brightness](../using/person.md#brightness) tells visitors
 so. Finding more about someone makes them brighter, so faint stars show where
 the gaps are.
 

@@ -5,7 +5,7 @@
 
 Kinlight draws a family tree as a night sky. Each person is a star, brighter the
 more of their story has survived. Choose a star and a panel tells that person's
-story, with the records, clippings and pictures it rests on, and says plainly
+story, with the records, clippings and pictures it rests on. It says plainly
 which parts are on record and which are only told in the family. Under the sky
 is [the land](using/land.md), a map where each life is a path through its
 places.
@@ -21,7 +21,8 @@ places.
   exactly. The Reference covers [every command](reference/commands.md) and
   [how the pieces fit](reference/architecture.md).
 
-Kinlight is open source, so that any family can make a sky of its own.
+Kinlight is free, and anyone can read and change its code, so that any family
+can make a sky of its own.
 
 > **Living people stay private by default.** For a living person, Kinlight
 > publishes only their name and their place in the tree. It treats anyone as
