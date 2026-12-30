@@ -1,12 +1,10 @@
 # Stories and evidence
 
-This page shows how to write a person's story, link it to the people and places
-in it, and record what it rests on: sources, newspaper clippings, how each
-parent is known, and the records you are still looking for. It ends with what a
-star's brightness is worked out.
+How to write a person's story, link it to people and places, and record what it
+rests on. The last section explains a star's brightness.
 
-Kinlight is built to show the difference between what is on record and what is
-only remembered. Neither is worth less; a reader deserves to know which is which.
+Kinlight shows the difference between what is on record and what is only
+remembered. Neither is worth less, but a reader deserves to know which is which.
 
 ## The story
 
@@ -36,51 +34,50 @@ He joined the *Home Guard* in 1940 and the regular army in 1942, which
 ```
 
 Within a paragraph you can use `*emphasis*`, `**strong**`, links to web
-addresses, written `[text](https://…)`, and links to people and places, below.
-Other formatting, such as headings, lists or pictures, is shown as plain text.
-HTML is not allowed.
+addresses, written `[text](https://…)`, and [links to people and places](#links). Other formatting, such as headings, lists or pictures, is shown
+as plain text. HTML is not allowed.
 
-## Links to people and places
+## Links
 
-To link to someone in the family, write their id in double brackets.
-`[[ellen-marsh]]` shows her name, Ellen Marsh. To show other words, put them
-after a `|`: `[[ellen-marsh|his mother]]` shows "his mother". A reader who
-follows the link goes to her star, across to another
-[constellation](constellations.md) if she belongs to one.
+To link to a person or place, write its id in double brackets. To show other
+words, put them after a `|`. Place ids come from
+[places.yaml](places-and-tags.md).
 
-A place links the same way, by its id in [places.yaml](places-and-tags.md):
-`[[thornbury-farm]]` shows "Thornbury Farm", and `[[thornbury-farm|the farm]]`
-shows "the farm". Following it goes down to [the land](ground.md) and flies to
-that place. A place that is not on the map shows as its words alone.
+| You write | It shows |
+| --- | --- |
+| `[[ellen-marsh]]` | Ellen Marsh |
+| `[[ellen-marsh\|his mother]]` | his mother |
+| `[[thornbury-farm]]` | Thornbury Farm |
+| `[[thornbury-farm\|the farm]]` | the farm |
+
+A link to a person goes to their star, across to another
+[constellation](constellations.md) if they belong to one. A link to a place goes
+down to [the land](ground.md) and flies to that place. A place that is not on
+the map shows as its words alone.
 
 The same links work in the `description` of the family, and of each
 constellation, in `kinlight.yaml`.
 
 To write two square brackets as text, put a backslash before each: `\[\[`.
 
-### A place in a story is a place in their life
+The [source format](../spec/source-format.md#links-to-people-and-places) has the
+full rules for links.
 
-Every place a person's story links to joins their [path](ground.md#paths) on
-the land. Thornbury Farm, Arthur's own `place`, is already first on his path,
-so linking it adds no stop. If `places.yaml` had Bayeux, linking it would add
-the place where he is buried.
+### Linking places
 
-So link a place from someone's story only where their own life touched it: where
-they lived, worked, married, served or are buried. When Arthur's story mentions
-a place his sister moved to, write its name without a link, and link it from her
-story instead.
+Every place a person's story links to joins their [path](ground.md#paths) on the
+land. Thornbury Farm, Arthur's own `place`, is already first on his path, so
+linking it adds no stop. If `places.yaml` had Bayeux, linking it would add the
+place where he is buried.
+
+| The place | What to do |
+| --- | --- |
+| The story tells of it, and the person's own life touched it: they lived, worked, married, served or are buried there. | Link it. |
+| It belongs to the life, but the story has no reason to mention it: a grave, the church where a baptism is recorded, land named in a deed. | Put it in the person's [`places` list](people.md#places), with a short note on why. It joins the path after the places the story links. |
+| It belongs to someone else's life, such as a place Arthur's sister moved to. | Write its name without a link. Link it from her story instead. |
 
 This is true of a person's story only. A link in a
-[place's story](place-stories.md#what-its-links-mean) adds to no one's path.
-
-Link a place where the story tells of it. A place that belongs to the life but
-that the story has no reason to mention, such as a grave, the church where a
-baptism is recorded or land named in a deed, goes in the person's
-[`places` list](people.md#places-in-their-life) instead, with a short note on
-why. It joins the path too, after the places the story links.
-
-The full rules for links are in the
-[source format](../spec/source-format.md#links-to-people-and-places).
+[place's story](place-stories.md#links) adds to no one's path.
 
 ## Sources
 
@@ -99,7 +96,7 @@ sources:
 ## Clippings
 
 A clipping is a short quotation from a newspaper or document, shown as it was
-printed. `source` and `quote` are required; `date`, `page` and `url` are
+printed. `source` and `quote` are required. `date`, `page` and `url` are
 optional.
 
 ```yaml
@@ -110,14 +107,14 @@ clippings:
     quote: Private A. Marsh, son of Mrs E. Marsh of Thornbury Farm, has died of wounds in France.
 ```
 
-Quote only as much as the story needs. A few lines are enough to show the
-record; a whole article belongs in `media` as a scan, if you have the right to
-share it (see [Pictures and documents](media.md)).
+Quote only the few lines the story needs. A whole article belongs in `media` as
+a scan, if you have the right to share it (see [Pictures and
+documents](media.md)).
 
-## Saying what is known
+## How we know
 
-`evidence_note` is a sentence or two, in plain words, about which parts of the story
-are on record and which are told:
+`evidence_note` is a sentence or two, in plain words, about which parts of the
+story are on record and which are told:
 
 ```yaml
 evidence_note: >
@@ -131,7 +128,7 @@ family memory for a document, or the other way round.
 ![The end of Jacobus Roosevelt's panel. How we know has a paragraph about his dates and two parents labeled family trees only; Still looking for asks for a burial record or death notice; Sources lists two links.](../images/evidence-panel.png)
 *How we know, Still looking for and Sources, as written in one person's file.*
 
-### How a parent is known
+### Evidence for parents
 
 Each parent link can carry its own `evidence`, one of five words, strongest
 first:
@@ -154,11 +151,11 @@ father:
 Leave `evidence` out until you have looked. The sky then says nothing about the
 link either way.
 
-## Records still to find
+## Still looking for
 
-`wanted` lists what you are still looking for. Each has a `title` and may have a
-`note`. It tells relatives where they might help, and reminds you where you
-stopped.
+`wanted` lists what you have not found yet. It tells relatives where they might
+help, and reminds you where you stopped. Each has a `title` and may have a
+`note`.
 
 ```yaml
 wanted:
@@ -167,12 +164,11 @@ wanted:
   - title: Any photograph of Arthur in uniform
 ```
 
-## People whose names are lost
+## Unknown names
 
-Sometimes you know a person existed without knowing who they were: a mother
-named only as "Mrs Marsh", a child mentioned once in a letter. Give them a file
-with `placeholder: true` and a `name` that says so, so the people around them
-connect:
+Sometimes you know a person existed but not who they were: a mother named only as
+"Mrs Marsh", a child mentioned once in a letter. Give them a file with
+`placeholder: true` and a `name` that says so, so the people around them connect:
 
 `people/thomas-marsh-mother.md`:
 
@@ -193,10 +189,10 @@ entry is too faded to read the name.
 
 Then point to them from the child, as usual: `mother: thomas-marsh-mother`.
 
-## How brightness is worked out
+## Brightness
 
 Each star's brightness is its *light*, from 0 (a name and little else) to 4 (a
-whole life well recorded). Kinlight works it out from what you have written:
+whole life well recorded). Kinlight adds up what you have written:
 
 | What you have | Adds |
 | --- | --- |
@@ -206,15 +202,19 @@ whole life well recorded). Kinlight works it out from what you have written:
 | Each picture or document with a file | 1, up to 2 |
 | A tagline | 1 |
 
-A total of 0 is light 0; 1 or 2 is light 1; 3 or 4 is light 2; 5 to 7 is light
-3; 8 or more is light 4.
+| Total | Light |
+| --- | --- |
+| 0 | 0 |
+| 1 or 2 | 1 |
+| 3 or 4 | 2 |
+| 5 to 7 | 3 |
+| 8 or more | 4 |
 
-Light measures how much of a person's story has survived, never the person;
-[What brightness means](../using/person.md#what-brightness-means) is how
-visitors are told so. Finding something about someone makes them brighter, and
-that is the point of the measure: it shows where the gaps are.
+Light measures how much of a person's story has survived, never the person.
+[Brightness](../using/person.md#brightness) tells visitors
+so. Finding more about someone makes them brighter, so faint stars show where
+the gaps are.
 
-If the count misrepresents someone, for example a person with a long story
-told from one source, you can set the light yourself with `light: 2`. Use it
-sparingly; the computed light is what makes faint stars an honest invitation
-to look further.
+If the count misrepresents someone, for example a person with a long story told
+from one source, you can set the light yourself with `light: 2`. Do this rarely:
+the computed light makes a faint star an honest invitation to look further.

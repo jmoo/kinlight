@@ -9,7 +9,7 @@ tell its own story with its own pictures and papers.
 
 ![A short tour of the Roosevelts' sky: a star is chosen and its story opens beside the sky, a search finds Franklin D. Roosevelt, the stars fall to a map of the family's places, one place and then the path of his life are shown, today's streets are switched on, and the view rises back to the sky.](docs/src/images/tour.gif)
 
-[Using a sky](docs/src/using/sky.md) · [Making a sky](docs/src/guide/quick-start.md) · [Example sky](https://kinlight.johndm.dev/) · [Specification](docs/src/spec/index.md)
+[Using a sky](docs/src/using/index.md) · [Making a sky](docs/src/guide/quick-start.md) · [Example sky](https://kinlight.johndm.dev/) · [Specification](docs/src/spec/index.md)
 
 - **A sky to look round.** Stars gather by family, and a faint one says little
   has survived of that life. Drag, zoom, [search](docs/src/using/find.md), and
@@ -23,7 +23,7 @@ tell its own story with its own pictures and papers.
 - **[Today's streets and old maps](docs/src/using/map-layers.md).** Streets are
   saved into your folder from OpenStreetMap ahead of time, and a scanned old map
   can be laid over the ground it shows.
-- **[More than one family](docs/src/guide/constellations.md)** in one sky, each
+- **[Several families](docs/src/guide/constellations.md)** in one sky, each
   a constellation with its own land.
 - **The living are private by default.** Only their name and place in the tree
   are published, and anyone whose file does not say is treated as living. The
@@ -34,7 +34,7 @@ tell its own story with its own pictures and papers.
   instead of dropping it.
 - **In and out by GEDCOM.** [`kinlight import`](docs/src/guide/other-software.md)
   starts a folder from the tree you keep in another program, and
-  [`kinlight export`](docs/src/guide/keeping.md#taking-it-to-another-program)
+  [`kinlight export`](docs/src/guide/keeping.md#export-to-gedcom)
   writes one back, without the details of the living unless you ask.
 - **No server and no accounts.** The sky is a static site for
   [any web host](docs/src/guide/share-static.md), or for
@@ -82,7 +82,7 @@ Ellen was born a Carver, the eldest of six, at Port Ellis.
 
 - **A static site.** `kinlight site` writes a folder you can put on GitHub
   Pages, any web host, or a USB stick. Anyone with the address can see it.
-  [Share it on the web](docs/src/guide/share-static.md).
+  [Share it publicly](docs/src/guide/share-static.md).
 - **Behind a sign-in.** Kinlight has no accounts of its own. Put a sign-in in
   front of the same folder, and only the people on your list can open it.
   [Share it privately](docs/src/guide/share-private.md) walks through it with
@@ -101,7 +101,7 @@ the specification.
 
 ## Documentation
 
-- [Using a sky](docs/src/using/sky.md), for anyone who was sent a link: moving
+- [Using a sky](docs/src/using/index.md), for anyone who was sent a link: moving
   around, [finding people](docs/src/using/find.md),
   [the land](docs/src/using/land.md), [sharing a link](docs/src/using/share.md)
   and [the privacy of the living](docs/src/using/privacy.md).
@@ -142,7 +142,7 @@ Your family's folder is yours: its people, stories and pictures are not part of
 Kinlight and the license asks nothing of them. If you change Kinlight itself and
 put the changed version in front of other people, on the web included, the
 license asks you to share your changes with them under the same terms.
-[What the license asks of you](docs/src/guide/share-static.md#what-the-license-asks-of-you)
+[The license](docs/src/guide/share-static.md#the-license)
 says what that means for a site you publish.
 
 Some things Kinlight ships are other people's work under their own terms: the

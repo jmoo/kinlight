@@ -5,33 +5,32 @@
 
 Kinlight draws a family tree as a night sky. Each person is a star, brighter the
 more of their story has survived. Choose a star and a panel tells that person's
-story, with the records, clippings and pictures it rests on, and says plainly
+story, with the records, clippings and pictures it rests on. It says plainly
 which parts are on record and which are only told in the family. Under the sky
 is [the land](using/land.md), a map where each life is a path through its
 places.
 
 **Which part is for you?**
 
-- **Someone sent you a link to a sky.** Read [Using a sky](using/sky.md): how to
-  move around, find people, and read their stories. It needs nothing but a
-  browser.
+- **Someone sent you a link to a sky.** Read [Using a sky](using/index.md). It
+  needs nothing but a browser.
 - **You want to make a sky for your family.** Start at the [Quick
   start](guide/quick-start.md). *Making a sky* is for family historians who have
   used a terminal and git a little.
 - **You write software.** The [Specification](spec/index.md) defines the files
-  exactly, and the Reference covers [every command](reference/commands.md) and
+  exactly. The Reference covers [every command](reference/commands.md) and
   [how the pieces fit](reference/architecture.md).
 
-Kinlight is open source, so that any family can make a sky of its own and look at
-it together.
+Kinlight is free, and anyone can read and change its code, so that any family
+can make a sky of its own.
 
-> **Living people stay private by default.** For a living person,
-> Kinlight publishes only their name and their place in the tree, and it treats
-> anyone as living until their file says otherwise. How much to show is your
-> family's choice, for everyone or for one person.
-> [Living people and privacy](guide/living.md) explains the choices.
+> **Living people stay private by default.** For a living person, Kinlight
+> publishes only their name and their place in the tree. It treats anyone as
+> living until their file says otherwise. How much to show is your family's
+> choice, for everyone or for one person. See
+> [Living people](guide/living.md).
 
-## See it in a minute
+## Try it
 
 With [Nix](https://nixos.org/download/) installed, this downloads Kinlight,
 builds the example family (the Roosevelts) and opens it in your browser:
@@ -44,7 +43,7 @@ The same example is on the web at
 [kinlight.johndm.dev](https://kinlight.johndm.dev/). To start your own
 family, follow the [Quick start](guide/quick-start.md).
 
-## What a family looks like
+## A family's files
 
 A family is a folder of plain text files that you write and keep. Each person is
 one file:

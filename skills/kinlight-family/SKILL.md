@@ -106,7 +106,7 @@ and its fix.
 
 1. Run `kinlight check .` and read the diff.
 2. Read what will be published, not only what you changed.
-   [Checking before you share](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md#checking-before-you-share)
+   [Check before sharing](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/living.md#check-before-sharing)
    shows how to build the sky and search the built files for a living
    person's name or a private detail. The check warns when a place's story
    names someone living. It does not see one named in a person's story, a
@@ -117,7 +117,7 @@ and its fix.
    [Pictures](writing.md#pictures).
 5. Publish only on the owner's word, each time. An earlier yes does not cover
    a later change. [Share it privately](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/share-private.md)
-   and [Share it on the web](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/share-static.md)
+   and [Share it publicly](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/share-static.md)
    cover how.
 
 Suggest a line in the family's `README.md`, and in the sky's description if
@@ -140,7 +140,7 @@ Keep it short. It holds what any helper must know before touching the folder:
 
 ## The routine
 
-[Keep your family's data](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/keeping.md) has the
+[Keep your data](https://github.com/jmoo/kinlight/blob/master/docs/src/guide/keeping.md) has the
 routine: edit, check, look, commit, and publish on the owner's word.
 
 ```sh

@@ -1,16 +1,18 @@
 # Places and tags
 
-This page shows how to describe the places your family lived and put them on the
-map. It ends with the labels that let readers filter the sky, such as everyone
-who served in a war. To give a place its own story, pictures and documents, see
-[A place's story](place-stories.md). To say which place lies inside which, draw
-its land or add streets around it, see [The land](ground.md).
+How to describe the places your family lived, put them on the map, and add
+labels that let readers filter the sky. Two other pages say more about places:
+
+- [A place's story](place-stories.md): give a place its own story, pictures and
+  documents.
+- [The land](ground.md): say which place lies inside which, draw a place's land
+  or add streets around it.
 
 ## Places
 
 Places live in `places.yaml`. Each entry starts with the place's id, which
 people's files use in `place:` and stories use in
-[links](stories.md#links-to-people-and-places).
+[links to people and places](stories.md#links).
 
 ```yaml
 thornbury-farm:
@@ -34,19 +36,23 @@ port-ellis:
 | Key | What it holds |
 | --- | --- |
 | `name` | Required. The name as readers should see it. |
-| `short` | A shorter name for the place's label on the map. See [Shorter names on the map](ground.md#shorter-names-on-the-map). |
+| `short` | A shorter name for the place's label on the map. See [Shorter names](ground.md#shorter-names). |
 | `region` | A wider area. Places in the same region are offered together as one filter. |
-| `kind` | What sort of place it is; see [Kinds of place](#kinds-of-place). Chooses the skyline drawn when the place has no backdrop and no photograph of its own, the place's mark on the map, and how close the map comes. |
+| `kind` | What sort of place it is. See [Kinds of place](#kinds-of-place). Chooses the skyline drawn when the place has no backdrop and no photograph of its own, the place's mark on the map, and how close the map comes. |
 | `lat`, `lon` | Where it is, in decimal degrees: latitude north, longitude east, negative for south and west. Write both or neither. |
 | `within` | The id of the place this one lies inside, such as the town a house is in. See [Places inside places](ground.md#places-inside-places). |
-| `area` | A file holding the outline of the place's land. See [The land of a place](ground.md#the-land-of-a-place). |
+| `area` | A file holding the outline of the place's land. See [A place's land](ground.md#a-places-land). |
 | `streets` | A file holding today's streets and rivers around the place. See [Today's streets](ground.md#todays-streets). |
-| `maps` | Scanned old maps of the place, drawn on the land; see [Old maps](old-maps.md). |
+| `maps` | Scanned old maps of the place, drawn on the land. See [Old maps](old-maps.md). |
 | `backdrop` | A picture of the place, shown behind the sky: its `file`, from your `media/` folder, and a `credit` saying who made it. With nothing to credit, the path alone will do. |
 | `tagline` | One sentence about the place, shown under its name. |
-| `story` | A Markdown file telling the place's story; see [A place's story](place-stories.md). |
+| `story` | A Markdown file telling the place's story. See [A place's story](place-stories.md). |
 | `media`, `sources` | The place's pictures, documents and sources, written as a person's are. With no `backdrop`, the first photograph heads the place's panel. |
-| `constellations` | What one family alone should read about the place, in a sky with several. See [When two families share a place](place-stories.md#when-two-families-share-a-place). |
+| `constellations` | What one family alone should read about the place, in a sky with several. See [Shared places](place-stories.md#shared-places). |
+
+Like any other picture, a backdrop is resized and stripped of hidden information
+before it is shared. The [credits and copyright](media.md#credits-and-copyright)
+advice applies too.
 
 ### Kinds of place
 
@@ -70,28 +76,24 @@ see](../using/map-layers.md#kinds-of-place).
 
 Leave `kind` out if you are not sure. The place is then drawn as `other` is.
 
-A backdrop is treated like any other picture: it is resized and stripped of
-hidden information before it is shared. The [credits and
-copyright](media.md#credits-and-copyright) advice applies to it too.
+### On the map
 
-### Putting a place on the map
-
-A place is on [the land](ground.md), the map under the sky, only if Kinlight
-knows where it is: it needs `lat` and `lon`, or an `area`. A place with neither
-is still shown by name in people's panels, marked "known by name only".
+A place is on [the land](ground.md), the map under the sky, only if it has `lat`
+and `lon`, or an `area`. A place with neither is still shown by name in people's
+panels, marked "known by name only".
 
 Most online maps show a point's latitude and longitude when you click or press
 on it. Copy both, with the minus sign if there is one. Two decimal places are
-enough for a town; a farmhouse or a church needs three.
+enough for a town. A farmhouse or a church needs three.
 
-### Places nobody uses yet
+### Unused places
 
 A place appears in the sky only once something shown leads to it: someone's
 `place`, `places` or story, another place's story, a `home`, or a place inside
 it. Until then it stays in your folder, and `kinlight check` names it. This also
 keeps a place private when only a [living person](living.md) uses it.
 
-### Regions and the family's home
+### Home and regions
 
 Two settings in `kinlight.yaml` use places:
 
@@ -101,10 +103,12 @@ regions: [The Vale, The Coast]
 ```
 
 `home` is the place shown before anyone is chosen: its name at the bottom left
-of the sky, and its skyline. A chosen person's own `place` replaces it, with a
-year in their life, such as "about 1912", under the name of someone who has
-died. `regions` sets the order regions are offered in as filters; regions you
-leave out follow after.
+of the sky, and its skyline. A chosen person's own `place` replaces it. For
+someone who has died, a year in their life, such as "about 1912", shows under
+the name.
+
+`regions` sets the order regions are offered in as filters. Regions you leave
+out follow after.
 
 ## Tags
 
@@ -124,9 +128,11 @@ farmer: { label: Farmers, group: Lives }
 emigrant: { label: Emigrants, group: Lives }
 ```
 
-`label` is required and is what readers see. `group` gathers tags under a
-heading, so readers see "Wars" and "Lives" rather than one long list. `order`
-sets their order within the group.
+| Key | What it holds |
+| --- | --- |
+| `label` | Required. What readers see. |
+| `group` | The heading the tag is listed under, such as "Wars" or "Lives". |
+| `order` | The tag's position within its group. |
 
 A tag that a person uses but `tags.yaml` does not describe still works. It is
 shown by its id, and `kinlight check` reminds you to describe it.
