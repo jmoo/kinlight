@@ -38,7 +38,7 @@ with two sliders at the bottom.
 With no group chosen, the list offers **Stories to start with**.
 
 ![The left side of the Roosevelts' sky. Under the search field are groups headed Honors, Lives and Offices, each a row of buttons. Presidents is chosen and lit in gold. In the sky, Theodore Roosevelt's star is bright and the others are dim.](../images/threads.png)
-*The groups beside the sky, with Presidents chosen. The presidents stay bright.*
+*The groups beside the sky, with Presidents chosen. Theodore Roosevelt's star stays bright.*
 
 ## View as
 
