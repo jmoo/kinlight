@@ -31,7 +31,8 @@ they lived, family lines, and those who are **With us now**. The groups differ
 from one family to the next. On a phone they are under **Explore**, the button
 with two sliders at the bottom.
 
-- Choose a group. Its people stay bright and the rest dim.
+- Choose a group. Its people stay bright and the rest dim. If you had a person
+  chosen, the sky lets them go.
 - The list below changes to those people, up to twelve of them.
 - Choose the group again to turn it off.
 

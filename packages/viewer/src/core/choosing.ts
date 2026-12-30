@@ -20,6 +20,14 @@ export function escapeFrom(open: Open): keyof Open | null {
 }
 
 /**
+ * Who stays chosen in the sky once a group is turned on, or off (`group` null). The sky lights a
+ * chosen person's family before any group, so turning a group on lets the person go.
+ */
+export function afterGroup(group: string | null, person: string | null): string | null {
+  return group ? null : person;
+}
+
+/**
  * Where the sky's camera turns when the choice changes: to the chosen person while their panel
  * is open, else to the whole constellation when it is not the one last framed (`framed`), else
  * nowhere. Closing a panel and letting a person go leave the camera where it is.

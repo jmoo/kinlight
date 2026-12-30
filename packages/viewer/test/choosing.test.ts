@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aim, closeOnGround, escapeFrom, type GroundChoice, groundPanel, type Open, pickPlace } from '../src/core/choosing.js';
+import { afterGroup, aim, closeOnGround, escapeFrom, type GroundChoice, groundPanel, type Open, pickPlace } from '../src/core/choosing.js';
 
 const none: Open = { drawer: false, finding: false, place: false, panel: false, person: false, filter: false };
 
@@ -84,5 +84,20 @@ describe('choosing on the land', () => {
 
   it('shows nothing when nothing is chosen', () => {
     expect(groundPanel(nothing)).toBeNull();
+  });
+});
+
+describe('turning a group on or off in the sky', () => {
+  it('lets a chosen person go when a group is turned on, so that the group is what lights', () => {
+    expect(afterGroup('office:president', 'nell-thorne')).toBeNull();
+  });
+
+  it('keeps the person when a group is turned off', () => {
+    expect(afterGroup(null, 'nell-thorne')).toBe('nell-thorne');
+  });
+
+  it('chooses nobody when nobody was chosen', () => {
+    expect(afterGroup('office:president', null)).toBeNull();
+    expect(afterGroup(null, null)).toBeNull();
   });
 });
