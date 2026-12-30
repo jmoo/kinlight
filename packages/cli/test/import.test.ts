@@ -585,21 +585,23 @@ describe('couples', () => {
     }
   });
 
-  it('have no tie that a sky shows as current, standing or ended by a death, unless it certainly began after they parted', () => {
-    const DEATH = '1 EVEN\n2 TYPE Ended by death';
-    const cases: [string, object[]][] = [
-      [`1 DIV Y\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'divorce' }]],
-      [`1 DIV\n2 DATE 1950\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'divorce', to: 1950 }]],
-      [`1 EVEN\n2 TYPE Partnership\n2 DATE 1940\n1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980\n1 DIV Y`, [{ kind: 'partner', ended: 'divorce', from: 1940 }, { kind: 'married', ended: 'divorce', from: 1950 }]],
-      [`1 DIV Y\n1 MARR Y\n${DEATH}`, [{ kind: 'married', ended: 'divorce' }]],
-      [`1 MARR\n2 DATE 1950\n1 DIV\n2 DATE 1955\n1 MARR\n2 DATE 1960\n${DEATH}\n2 DATE 1980`, [{ kind: 'married', ended: 'divorce', from: 1950, to: 1955 }, { kind: 'married', ended: 'death', from: 1960, to: 1980 }]],
-      [`1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980`, [{ kind: 'married', ended: 'death', from: 1950, to: 1980 }]],
-      [`1 _MEND\n2 DATE 1925\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'unknown', to: 1925 }]],
-      [`1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980\n1 EVEN\n2 TYPE Ended`, [{ kind: 'married', ended: 'unknown', from: 1950 }]],
-    ];
-    for (const [events, wanted] of cases) expect(partnersIn(events).ties.map((tie) => ({ ...tie, note: undefined })), events).toEqual(wanted);
+  describe('have no tie that a sky shows as current, standing or ended by a death, unless it certainly began after they parted', () => {
+      const DEATH = '1 EVEN\n2 TYPE Ended by death';
 
-    // Every story of up to five events, each five years after the one before in the file when it has a date, and then five years before.
+    it('in each of these', () => {
+      const cases: [string, object[]][] = [
+        [`1 DIV Y\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'divorce' }]],
+        [`1 DIV\n2 DATE 1950\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'divorce', to: 1950 }]],
+        [`1 EVEN\n2 TYPE Partnership\n2 DATE 1940\n1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980\n1 DIV Y`, [{ kind: 'partner', ended: 'divorce', from: 1940 }, { kind: 'married', ended: 'divorce', from: 1950 }]],
+        [`1 DIV Y\n1 MARR Y\n${DEATH}`, [{ kind: 'married', ended: 'divorce' }]],
+        [`1 MARR\n2 DATE 1950\n1 DIV\n2 DATE 1955\n1 MARR\n2 DATE 1960\n${DEATH}\n2 DATE 1980`, [{ kind: 'married', ended: 'divorce', from: 1950, to: 1955 }, { kind: 'married', ended: 'death', from: 1960, to: 1980 }]],
+        [`1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980`, [{ kind: 'married', ended: 'death', from: 1950, to: 1980 }]],
+        [`1 _MEND\n2 DATE 1925\n${DEATH}\n1 MARR Y`, [{ kind: 'married', ended: 'unknown', to: 1925 }]],
+        [`1 MARR\n2 DATE 1950\n${DEATH}\n2 DATE 1980\n1 EVEN\n2 TYPE Ended`, [{ kind: 'married', ended: 'unknown', from: 1950 }]],
+      ];
+      for (const [events, wanted] of cases) expect(partnersIn(events).ties.map((tie) => ({ ...tie, note: undefined })), events).toEqual(wanted);
+    });
+
     type Event = { line: string; dated: boolean; is: 'start' | 'parting' | 'death' };
     const EVENTS: Event[] = [
       { line: '1 MARR', dated: true, is: 'start' },
@@ -613,10 +615,12 @@ describe('couples', () => {
       { line: DEATH, dated: true, is: 'death' },
       { line: DEATH, dated: false, is: 'death' },
     ];
-    let stories: Event[][] = [[]];
-    let current = 0;
-    for (let length = 1; length <= 5; length++) {
-      stories = stories.flatMap((story) => EVENTS.map((event) => [...story, event]));
+
+    const longer = (stories: Event[][]) => stories.flatMap((story) => EVENTS.map((event) => [...story, event]));
+
+    /** How many ties these stories have that a sky shows as current, each of them checked. Each event is five years after the one before in the file when it has a date, and then five years before. */
+    const currentIn = (stories: Event[][]): number => {
+      let current = 0;
       for (const [story, yearAt] of stories.flatMap((story) => [(at: number) => 1950 + 5 * at, (at: number) => 1950 - 5 * at].map((years) => [story, years] as const))) {
         const text = story.map(({ line, dated }, at) => (dated ? `${line}\n2 DATE ${yearAt(at)}` : line)).join('\n');
         const certainlyAfter = (from: unknown, kinds: Event['is'][]) => story.every(({ is, dated }, at) => !kinds.includes(is) || (dated && typeof from === 'number' && yearAt(at) < from));
@@ -627,9 +631,24 @@ describe('couples', () => {
           expect(certainlyAfter(tie.from, isStanding ? ['parting', 'death'] : ['parting']), `${text.replaceAll('\n', ' | ')} gave ${JSON.stringify(tie)}`).toBe(true);
         }
       }
-    }
-    expect(current).toBeGreaterThan(10_000);
-  }, 120_000);
+      return current;
+    };
+
+    it('in every story of up to four events', () => {
+      let stories: Event[][] = [[]];
+      let current = 0;
+      for (let length = 1; length <= 4; length++) current += currentIn((stories = longer(stories)));
+      expect(current).toBeGreaterThan(5000);
+    }, 120_000);
+
+    // The stories of five events, in as many tests as there are events to begin with: a test that runs for a minute or more fails the whole run on a slow machine.
+    it.each(EVENTS.map((first, at) => [at + 1, first.line.replaceAll('\n', ' | ') + (first.dated ? ' with a date' : ''), first] as const))('in every story of five events (%i of 10), those that begin with %s', (_at, _line, first) => {
+      const current = currentIn(longer(longer(longer(longer([[first]])))));
+      // Nothing that follows a parting with no date is certainly after it.
+      if (first.is === 'parting' && !first.dated) expect(current).toBe(0);
+      else expect(current).toBeGreaterThan(1000);
+    }, 120_000);
+  });
 
   it('may have any number of people and of notes, with a report that names each', () => {
     const { report } = imported(Array.from({ length: 200_000 }, (_, i) => `0 @I${i}@ INDI\n1 NAME Ellen /Marsh/\n`).join(''));

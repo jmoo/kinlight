@@ -125,17 +125,19 @@ describe('every way to tell of a couple, in one family record and in two', () =>
     // With one of each, fewer events are enough: only what is held back differs from both living.
     for (const [who, husbandDied, wifeDied, most] of [['both living', false, false, 4], ['both dead', true, true, 4], ['one of each', true, false, 2]] as const) {
       const cases = set.filter(({ events }) => events.length <= most);
-      it(`shows a tie that stands only when every ending is dated and certainly before it began: ${name}, ${who}`, async () => {
-        const wrong = new Map<string, string[]>();
-        for (let at = 0; at < cases.length; at += AT_ONCE) {
-          const some = cases.slice(at, at + AT_ONCE);
+      // One test for each lot of cases: a test that runs for a minute or more fails the whole run on a slow machine.
+      const parts = Math.ceil(cases.length / AT_ONCE);
+      for (let part = 0; part < parts; part++) {
+        it(`shows a tie that stands only when every ending is dated and certainly before it began: ${name}, ${who} (${part + 1} of ${parts})`, async () => {
+          const some = cases.slice(part * AT_ONCE, (part + 1) * AT_ONCE);
           const all = await tiesOf(some, husbandDied, wifeDied);
+          const wrong = new Map<string, string[]>();
           some.forEach((one, i) => {
             for (const rule of broken(one, all[i]!, husbandDied, wifeDied)) (wrong.get(rule) ?? wrong.set(rule, []).get(rule)!).push(`${inWords(one)} gave ${JSON.stringify(all[i]!.map(({ a: _a, b: _b, ...tie }) => tie))}`);
           });
-        }
-        expect(Object.fromEntries([...wrong].map(([rule, list]) => [rule, { count: list.length, first: list.slice(0, 5) }]))).toEqual({});
-      }, 120_000);
+          expect(Object.fromEntries([...wrong].map(([rule, list]) => [rule, { count: list.length, first: list.slice(0, 5) }]))).toEqual({});
+        }, 120_000);
+      }
     }
   }
 });
